@@ -14,6 +14,10 @@ A $C^*$-algebra is a Banach *-algebra satisfying $\|a^*a\|=\|a\|^2$. A von Neuma
 
 The Gelfand representation identifies commutative unital $C^*$-algebras with continuous functions on compact Hausdorff spaces. The spectral theorem describes normal operators through projection-valued measures. Positivity and states connect operator algebras to quantum probability.
 
+## Norm and weak closures
+
+A norm-closed *-subalgebra of $B(H)$ is a $C^*$-algebra; a unital *-subalgebra closed in the weak operator topology is a von Neumann algebra. The weak closure is also the strong operator closure for a unital *-algebra by the bicommutant theorem. These closures capture different notions of convergence, so specify whether an algebra is closed in norm, strong, or weak topology.
+
 ## Practice Problems
 
 1. Verify the $C^*$ identity for a matrix with the operator norm.

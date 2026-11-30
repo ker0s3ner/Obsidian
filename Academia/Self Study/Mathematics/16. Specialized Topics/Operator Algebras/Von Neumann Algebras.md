@@ -26,6 +26,10 @@ Von Neumann algebras are "measure-theoretic" while C\*-algebras are "topological
 
 ---
 
+## Bicommutant characterization
+
+For a unital *-subalgebra $M\subseteq B(H)$, the bicommutant theorem identifies its weak and strong operator closures with $M''$. The commutant $M'$ consists of operators commuting with every element of $M$. A von Neumann algebra therefore has both an analytic closure property and an algebraic characterization. Its projections form a complete lattice, unlike projections in a general norm-closed $C^*$-algebra.
+
 ## Practice Problems
 
 1. Show that $B(H)$ itself is a von Neumann algebra.

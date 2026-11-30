@@ -23,6 +23,10 @@ $$\varphi(a) = \langle \pi_\varphi(a)\Omega, \Omega\rangle$$
 
 ---
 
+## Cyclic representation from a state
+
+Given a state $\varphi$ on a unital $C^*$-algebra, define a positive semidefinite form $\langle a,b\rangle=\varphi(b^*a)$, quotient by its null space, and complete to a Hilbert space. Left multiplication induces a representation $\pi_\varphi$ with a cyclic vector $\xi_\varphi$ such that $\varphi(a)=\langle\pi_\varphi(a)\xi_\varphi,\xi_\varphi\rangle$. This turns abstract positive functionals into concrete operator models.
+
 ## Practice Problems
 
 1. Verify $\langle a,b\rangle = \varphi(b^*a)$ is positive semi-definite using positivity of $\varphi$.

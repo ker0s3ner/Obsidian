@@ -24,6 +24,10 @@ $$L(G) = \{\lambda_g : g \in G\}''$$
 
 ---
 
+## Left regular representation
+
+For a discrete group $G$, the left regular representation acts on $\ell^2(G)$ by $\lambda_g\delta_h=\delta_{gh}$. The group von Neumann algebra $L(G)$ is the weak-operator closure of the span of these operators. It carries a canonical trace $\tau(x)=\langle x\delta_e,\delta_e\rangle$. Group properties such as amenability and conjugacy-class growth influence the algebra, but implications require precise hypotheses.
+
 ## Practice Problems
 
 1. Show $\lambda_g \lambda_h = \lambda_{gh}$, i.e. $g \mapsto \lambda_g$ is a group homomorphism into unitaries.

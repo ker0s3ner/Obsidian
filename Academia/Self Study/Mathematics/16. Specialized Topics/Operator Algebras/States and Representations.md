@@ -26,6 +26,10 @@ A **representation** of $A$ is a $*$-homomorphism $\pi : A \to B(H)$. It is:
 
 ---
 
+## Convex structure of states
+
+A state is a positive linear functional of norm one. The state space is convex, and its extreme points are pure states. For commutative unital $C^*$-algebras $C(X)$, states correspond to probability measures on $X$, and pure states correspond to point evaluations. In a representation, states arise as vector or density-matrix expectations; GNS gives a representation for every state.
+
 ## Practice Problems
 
 1. Show pure states correspond to irreducible GNS representations.

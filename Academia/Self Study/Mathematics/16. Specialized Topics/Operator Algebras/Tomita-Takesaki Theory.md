@@ -23,6 +23,10 @@ The one-parameter group $\sigma_t(a) = \Delta^{it} a \Delta^{-it}$ is the **modu
 
 ---
 
+## Modular operator and flow
+
+For a von Neumann algebra with a cyclic separating vector $\Omega$, the closure of $S_0(x\Omega)=x^*\Omega$ has polar decomposition $S=J\Delta^{1/2}$. The modular operator $\Delta$ generates the modular automorphism group $\sigma_t(x)=\Delta^{it}x\Delta^{-it}$. This theory links states to intrinsic dynamics and classifies type III factors. Cyclic and separating assumptions are essential for this construction.
+
 ## Practice Problems
 
 1. Explain why $\Omega$ must be both cyclic and separating for the construction to work.

@@ -24,6 +24,10 @@ Classification uses the behavior of **projections** and whether a trace exists.
 
 ---
 
+## Factors and Murray–von Neumann types
+
+A factor has center consisting only of scalar multiples of the identity. Type I factors resemble $B(H)$; type II factors have a trace with continuous dimension theory; type III factors have no nonzero finite projections and are organized by modular theory. The classification depends on the chosen representation and factor properties. Distinguish finite and semifinite traces, and avoid identifying a type solely from one example’s Hilbert-space dimension.
+
 ## Practice Problems
 
 1. Show $B(H)$ for finite-dimensional $H$ is type I.
