@@ -30,3 +30,9 @@ For a polynomial $p$, define $p(T)$ by substitution; spectral mapping gives $\si
 1. Show $f(T)$ is self-adjoint whenever $f$ is real-valued.
 2. Explain why $\sqrt{T}$ is only defined this way when $\sigma(T) \subset [0,\infty)$.
 3. Verify $\|f(T)\| = \sup_{\lambda \in \sigma(T)} |f(\lambda)|$.
+
+---
+
+## Example for self-adjoint operators
+
+If $T$ is bounded self-adjoint and $f$ is continuous on its spectrum, then $f(T)$ is defined by the continuous functional calculus and satisfies $\|f(T)\|=\sup_{\lambda\in\sigma(T)}|f(\lambda)|$. In particular, if $T\ge0$, its square root is $f(T)$ for $f(\lambda)=\sqrt\lambda$. Positivity and order can therefore be studied through scalar functions.

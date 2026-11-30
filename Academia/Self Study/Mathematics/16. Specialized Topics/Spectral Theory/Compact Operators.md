@@ -30,3 +30,9 @@ For a compact operator on an infinite-dimensional Banach space, every nonzero sp
 1. Show every finite-rank operator is compact.
 2. Explain why $0$ must be in the spectrum of a compact operator on an infinite-dimensional space.
 3. Verify a diagonal operator with eigenvalues $\lambda_n \to 0$ is compact.
+
+---
+
+## Example: integral operators
+
+An integral operator $(Tf)(x)=\int_a^b k(x,y)f(y)dy$ with a square-integrable kernel is Hilbert–Schmidt and therefore compact on $L^2$. Approximating the kernel by finite sums of separated functions approximates $T$ by finite-rank operators. Compactness then forces the nonzero spectrum to consist of isolated eigenvalues with finite multiplicity.

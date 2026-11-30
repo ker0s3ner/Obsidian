@@ -34,3 +34,9 @@ The resolvent set is open, and the resolvent map is analytic there. For complex 
 1. Show every eigenvalue lies in the spectrum.
 2. Find $\sigma(T)$ for the shift operator $T(x_1,x_2,\ldots) = (0,x_1,x_2,\ldots)$ on $\ell^2$.
 3. Explain why $\sigma(T)$ is always closed and bounded.
+
+---
+
+## Example: diagonal operators
+
+For $T(x_n)=(\lambda_nx_n)$ on $\ell^2$, the spectrum is the closure of the set of diagonal entries. A value $\lambda_n$ is an eigenvalue when it occurs as a coordinate, while a limit point of the entries may belong to the spectrum without being an eigenvalue. This distinguishes point spectrum from continuous spectrum in an explicit setting.

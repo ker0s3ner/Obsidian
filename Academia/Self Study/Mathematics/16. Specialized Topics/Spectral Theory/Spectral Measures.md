@@ -28,3 +28,9 @@ A spectral measure assigns orthogonal projections $E(B)$ to Borel subsets of the
 1. Verify $E(A)$ being a projection means $E(A)^2 = E(A) = E(A)^*$.
 2. Show $\mu_x(\sigma(T)) = \|x\|^2$.
 3. Explain how point masses of $\mu_x$ correspond to eigenvalues of $T$.
+
+---
+
+## Scalar spectral measures
+
+For a vector $x$, define $\mu_x(B)=\langle E(B)x,x\rangle$. Then $\|f(T)x\|^2=\int |f(\lambda)|^2d\mu_x(\lambda)$ for a normal operator and bounded Borel $f$. This reduces operator estimates on one vector to scalar integration. Atomic mass at $\lambda$ corresponds to the projection of $x$ onto the eigenspace at that value.

@@ -34,3 +34,9 @@ A bounded self-adjoint operator satisfies $T=T^*$ and has real spectrum. For an 
 1. Show $\langle Tx,x\rangle \in \mathbb{R}$ for self-adjoint $T$.
 2. Prove eigenvectors for distinct eigenvalues of a self-adjoint operator are orthogonal.
 3. Explain why $r(T) = \|T\|$ for self-adjoint $T$ but not for general bounded operators.
+
+---
+
+## Deficiency and self-adjoint extensions
+
+A densely defined symmetric operator may have multiple self-adjoint extensions or none. The deficiency spaces $\ker(T^*\mp iI)$ measure the obstruction; equality of their dimensions characterizes existence of self-adjoint extensions in the standard von Neumann theory. This is why specifying a differential operator without its domain is insufficient to determine its spectrum.

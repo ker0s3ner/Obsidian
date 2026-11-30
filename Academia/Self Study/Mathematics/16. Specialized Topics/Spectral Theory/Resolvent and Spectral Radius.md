@@ -30,3 +30,9 @@ The resolvent $R(\lambda,T)=(\lambda I-T)^{-1}$ is analytic on the resolvent set
 1. Verify the resolvent identity from the definition of $R(\lambda)$.
 2. Compute $r(T)$ for a diagonal operator with eigenvalues $\lambda_n \to 0$.
 3. Explain why $r(T) \leq \|T\|$ always holds.
+
+---
+
+## Example: powers of a diagonal operator
+
+For a diagonal operator on $\ell^2$ with diagonal entries $\lambda_n$, $\|T^k\|=\sup_n|\lambda_n|^k$ and the spectrum is the closure of the entries. Hence the spectral radius equals $\sup_n|\lambda_n|=\|T\|$. For nonnormal operators, the spectral radius can be strictly smaller than the norm, even though the spectral-radius formula still holds.

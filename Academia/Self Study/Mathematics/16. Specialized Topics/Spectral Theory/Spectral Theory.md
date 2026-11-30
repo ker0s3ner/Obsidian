@@ -33,3 +33,9 @@ The spectrum consists of scalars for which $T-\lambda I$ is not boundedly invert
 
 - John B. Conway, *A Course in Functional Analysis*
 - Michael Reed and Barry Simon, *Methods of Modern Mathematical Physics I*
+
+---
+
+## How the hypotheses guide the theorem
+
+Use the bounded-operator spectrum as the starting point, then add structure: compactness makes nonzero spectrum discrete; self-adjointness forces real spectrum and orthogonal eigenspaces; normality gives a projection-valued spectral measure. Functional calculus turns scalar functions into operators. For unbounded operators, domain and closedness become part of the spectral problem. Identify which structural hypothesis is available before selecting a spectral theorem.
