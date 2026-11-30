@@ -30,6 +30,12 @@ Von Neumann algebras are "measure-theoretic" while C\*-algebras are "topological
 
 For a unital *-subalgebra $M\subseteq B(H)$, the bicommutant theorem identifies its weak and strong operator closures with $M''$. The commutant $M'$ consists of operators commuting with every element of $M$. A von Neumann algebra therefore has both an analytic closure property and an algebraic characterization. Its projections form a complete lattice, unlike projections in a general norm-closed $C^*$-algebra.
 
+## Example: multiplication and commutants
+
+On $L^2(X,\mu)$, bounded multiplication operators by $L^\infty$ functions form a commutative von Neumann algebra under standard hypotheses. Its commutant is itself when the representation has the usual multiplicity-one form. The bicommutant theorem turns this commutation property into a characterization of the weak closure.
+
+---
+
 ## Practice Problems
 
 1. Show that $B(H)$ itself is a von Neumann algebra.
@@ -37,7 +43,3 @@ For a unital *-subalgebra $M\subseteq B(H)$, the bicommutant theorem identifies 
 3. Explain why $L^\infty(X,\mu)$ acting by multiplication on $L^2(X,\mu)$ is a von Neumann algebra.
 
 ---
-
-## Example: multiplication and commutants
-
-On $L^2(X,\mu)$, bounded multiplication operators by $L^\infty$ functions form a commutative von Neumann algebra under standard hypotheses. Its commutant is itself when the representation has the usual multiplicity-one form. The bicommutant theorem turns this commutation property into a characterization of the weak closure.

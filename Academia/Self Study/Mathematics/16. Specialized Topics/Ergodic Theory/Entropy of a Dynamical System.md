@@ -35,6 +35,12 @@ $h(T)$ measures the exponential growth rate of distinguishable orbit segments â€
 
 For a finite measurable partition $\mathcal P$, its entropy is $H(\mathcal P)=-\sum_{A\in\mathcal P}\mu(A)\log\mu(A)$. The entropy rate measures the asymptotic information per iterate in the joined partitions $\bigvee_{k=0}^{n-1}T^{-k}\mathcal P$. Kolmogorovâ€“Sinai entropy is the supremum over finite partitions. It is invariant under measure-theoretic isomorphism but can be infinite; logarithm base sets units.
 
+## Bernoulli shift example
+
+For a Bernoulli shift with symbol probabilities $p_1,\ldots,p_m$, the measure-theoretic entropy is $-\sum_i p_i\log p_i$. It is zero for a deterministic one-symbol process and maximal for a uniform distribution on the alphabet. Entropy is invariant under measure-theoretic conjugacy, making it a useful obstruction to isomorphism, but equal entropy does not imply isomorphism.
+
+---
+
 ## Practice Problems
 
 1. Compute $H(\mathcal{P})$ for a partition into $n$ equal-measure pieces.
@@ -42,7 +48,3 @@ For a finite measurable partition $\mathcal P$, its entropy is $H(\mathcal P)=-\
 3. Show that an isometry (e.g. a rotation) has zero entropy.
 
 ---
-
-## Bernoulli shift example
-
-For a Bernoulli shift with symbol probabilities $p_1,\ldots,p_m$, the measure-theoretic entropy is $-\sum_i p_i\log p_i$. It is zero for a deterministic one-symbol process and maximal for a uniform distribution on the alphabet. Entropy is invariant under measure-theoretic conjugacy, making it a useful obstruction to isomorphism, but equal entropy does not imply isomorphism.

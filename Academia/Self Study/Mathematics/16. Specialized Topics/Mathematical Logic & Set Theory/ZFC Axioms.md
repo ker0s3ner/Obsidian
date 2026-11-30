@@ -29,6 +29,12 @@ Naive set theory (unrestricted comprehension: "$\{x : \phi(x)\}$ is a set for an
 
 ---
 
+## Why each axiom matters
+
+Pairing, union, power set, and infinity build basic set constructions; separation forms subsets of an existing set, while replacement collects images of definable functions. Foundation rules out membership cycles, and choice selects from arbitrary families. The axiom of infinity creates an inductive set containing the natural numbers. Understanding the cumulative hierarchy clarifies why unrestricted comprehension is avoided and how each construction stays within set theory.
+
+---
+
 ## Practice Problems
 
 1. Derive a contradiction from unrestricted comprehension using Russell's paradox.
@@ -36,7 +42,3 @@ Naive set theory (unrestricted comprehension: "$\{x : \phi(x)\}$ is a set for an
 3. Explain why Foundation rules out a set $A$ with $A \in A$.
 
 ---
-
-## Why each axiom matters
-
-Pairing, union, power set, and infinity build basic set constructions; separation forms subsets of an existing set, while replacement collects images of definable functions. Foundation rules out membership cycles, and choice selects from arbitrary families. The axiom of infinity creates an inductive set containing the natural numbers. Understanding the cumulative hierarchy clarifies why unrestricted comprehension is avoided and how each construction stays within set theory.

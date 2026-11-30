@@ -23,6 +23,12 @@ For a fixed vector $x \in H$, $\mu_x(A) = \langle E(A)x, x\rangle$ is an ordinar
 
 A spectral measure assigns orthogonal projections $E(B)$ to Borel subsets of the spectrum, with countable additivity in the strong operator topology. A normal operator can be represented as $T=\int z\,dE(z)$. Scalar measures $\langle E(\cdot)x,x\rangle$ encode the behavior seen by each vector. This integral generalizes diagonalization to continuous spectrum.
 
+## Scalar spectral measures
+
+For a vector $x$, define $\mu_x(B)=\langle E(B)x,x\rangle$. Then $\|f(T)x\|^2=\int |f(\lambda)|^2d\mu_x(\lambda)$ for a normal operator and bounded Borel $f$. This reduces operator estimates on one vector to scalar integration. Atomic mass at $\lambda$ corresponds to the projection of $x$ onto the eigenspace at that value.
+
+---
+
 ## Practice Problems
 
 1. Verify $E(A)$ being a projection means $E(A)^2 = E(A) = E(A)^*$.
@@ -30,7 +36,3 @@ A spectral measure assigns orthogonal projections $E(B)$ to Borel subsets of the
 3. Explain how point masses of $\mu_x$ correspond to eigenvalues of $T$.
 
 ---
-
-## Scalar spectral measures
-
-For a vector $x$, define $\mu_x(B)=\langle E(B)x,x\rangle$. Then $\|f(T)x\|^2=\int |f(\lambda)|^2d\mu_x(\lambda)$ for a normal operator and bounded Borel $f$. This reduces operator estimates on one vector to scalar integration. Atomic mass at $\lambda$ corresponds to the projection of $x$ onto the eigenspace at that value.

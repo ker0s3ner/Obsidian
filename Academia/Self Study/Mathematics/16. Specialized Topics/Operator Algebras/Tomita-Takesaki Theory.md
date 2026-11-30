@@ -27,6 +27,12 @@ The one-parameter group $\sigma_t(a) = \Delta^{it} a \Delta^{-it}$ is the **modu
 
 For a von Neumann algebra with a cyclic separating vector $\Omega$, the closure of $S_0(x\Omega)=x^*\Omega$ has polar decomposition $S=J\Delta^{1/2}$. The modular operator $\Delta$ generates the modular automorphism group $\sigma_t(x)=\Delta^{it}x\Delta^{-it}$. This theory links states to intrinsic dynamics and classifies type III factors. Cyclic and separating assumptions are essential for this construction.
 
+## Finite-dimensional intuition
+
+For the algebra of all matrices with a faithful density matrix $\rho$, the modular automorphism group associated to the state $\varphi(x)=\operatorname{Tr}(\rho x)$ is $\sigma_t(x)=\rho^{it}x\rho^{-it}$. The general Tomita–Takesaki theorem extends this inner evolution to arbitrary von Neumann algebras with a cyclic separating vector, where the modular flow need not be inner within the algebra.
+
+---
+
 ## Practice Problems
 
 1. Explain why $\Omega$ must be both cyclic and separating for the construction to work.
@@ -34,7 +40,3 @@ For a von Neumann algebra with a cyclic separating vector $\Omega$, the closure 
 3. Look up the KMS condition and its relation to $\sigma_t$.
 
 ---
-
-## Finite-dimensional intuition
-
-For the algebra of all matrices with a faithful density matrix $\rho$, the modular automorphism group associated to the state $\varphi(x)=\operatorname{Tr}(\rho x)$ is $\sigma_t(x)=\rho^{it}x\rho^{-it}$. The general Tomita–Takesaki theorem extends this inner evolution to arbitrary von Neumann algebras with a cyclic separating vector, where the modular flow need not be inner within the algebra.

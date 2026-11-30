@@ -18,13 +18,6 @@ The maximum principle controls extrema of many elliptic and parabolic equations.
 
 A PDE relates a function of several variables to its partial derivatives. Record the order, linearity, coefficients, domain, initial data, and boundary conditions before selecting a method. Separation of variables is effective on domains with compatible boundaries; characteristics solve many first-order equations; energy methods establish uniqueness and stability. A formal solution is not a complete initial-boundary value solution until the data and regularity conditions are checked.
 
-## Practice Problems
-
-1. Classify the heat, wave, and Laplace equations.
-2. Solve the one-dimensional heat equation using separation of variables for homogeneous boundary data.
-3. Derive the characteristic curves for $u_t+cu_x=0$.
-4. Explain the difference between a classical and a weak solution.
-
 ## Related Topics
 
 [[6. Calculus]] · [[12. Analysis]] · [[9. Linear Algebra]]
@@ -33,3 +26,12 @@ A PDE relates a function of several variables to its partial derivatives. Record
 
 - Lawrence C. Evans, *Partial Differential Equations*
 - Walter A. Strauss, *Partial Differential Equations: An Introduction*
+
+---
+
+## Practice Problems
+
+1. Classify the heat, wave, and Laplace equations.
+2. Solve the one-dimensional heat equation using separation of variables for homogeneous boundary data.
+3. Derive the characteristic curves for $u_t+cu_x=0$.
+4. Explain the difference between a classical and a weak solution.

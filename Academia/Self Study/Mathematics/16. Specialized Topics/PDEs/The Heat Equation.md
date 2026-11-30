@@ -25,6 +25,12 @@ Even if $f$ is only bounded and measurable, $u(x,t)$ is $C^\infty$ for any $t > 
 
 On a bounded domain, the heat equation $u_t=\kappa\Delta u$ with homogeneous Dirichlet boundary data can be expanded in Laplacian eigenfunctions, each mode decaying as $e^{-\kappa\lambda t}$. The maximum principle prevents new interior extrema, and energy decreases over time. On $\mathbb R^n$, convolution with the Gaussian heat kernel gives the solution for suitable initial data. Boundary conditions change the eigenbasis and long-term behavior.
 
+## Fundamental solution
+
+On $\mathbb R^n$, the heat kernel is $G_t(x)=(4\pi\kappa t)^{-n/2}e^{-|x|^2/(4\kappa t)}$. The solution is $u(t)=G_t*f$, so initial data are smoothed instantly for every $t>0$. The kernel has total mass one and satisfies the semigroup law $G_t*G_s=G_{t+s}$. Boundary conditions alter this representation.
+
+---
+
 ## Practice Problems
 
 1. Verify $\Phi(x,t)$ solves the heat equation for $t > 0$.
@@ -32,7 +38,3 @@ On a bounded domain, the heat equation $u_t=\kappa\Delta u$ with homogeneous Dir
 3. Explain why solving the heat equation backward in time is ill-posed.
 
 ---
-
-## Fundamental solution
-
-On $\mathbb R^n$, the heat kernel is $G_t(x)=(4\pi\kappa t)^{-n/2}e^{-|x|^2/(4\kappa t)}$. The solution is $u(t)=G_t*f$, so initial data are smoothed instantly for every $t>0$. The kernel has total mass one and satisfies the semigroup law $G_t*G_s=G_{t+s}$. Boundary conditions alter this representation.

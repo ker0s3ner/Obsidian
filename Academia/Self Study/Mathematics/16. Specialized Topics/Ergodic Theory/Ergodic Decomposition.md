@@ -25,6 +25,12 @@ Ergodic measures are the "extreme points" of the (convex) set of invariant measu
 
 Under standard hypotheses for a Borel action on a suitable space, an invariant probability measure can be represented as an integral of ergodic invariant measures. This expresses a nonergodic system as a statistical mixture of its ergodic components. The decomposition is unique up to measure-theoretic equivalence, but pointwise invariant functions and the underlying topology require care. Ergodic components are not necessarily closed invariant subsets.
 
+## Invariant functions and components
+
+The ergodic components can be viewed through the invariant sigma-algebra: conditional expectation onto this sigma-algebra gives the componentwise average of an observable. In an ergodic system the invariant sigma-algebra is trivial, so the conditional expectation is constant. This connects the decomposition theorem directly to Birkhoff’s theorem and explains why nonergodic time averages can depend on the component.
+
+---
+
 ## Practice Problems
 
 1. Explain why the set of invariant measures is convex.
@@ -32,7 +38,3 @@ Under standard hypotheses for a Borel action on a suitable space, an invariant p
 3. Relate the ergodic decomposition to extreme points of a convex set.
 
 ---
-
-## Invariant functions and components
-
-The ergodic components can be viewed through the invariant sigma-algebra: conditional expectation onto this sigma-algebra gives the componentwise average of an observable. In an ergodic system the invariant sigma-algebra is trivial, so the conditional expectation is constant. This connects the decomposition theorem directly to Birkhoff’s theorem and explains why nonergodic time averages can depend on the component.

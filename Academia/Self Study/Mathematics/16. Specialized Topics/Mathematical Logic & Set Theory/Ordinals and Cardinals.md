@@ -29,6 +29,12 @@ $\aleph_0 = |\mathbb{N}|$; $2^{\aleph_0} = |\mathbb{R}|$ (the continuum).
 
 An ordinal represents the order type of a well-ordered set; each ordinal is the set of its predecessors. Ordinal addition and multiplication are order-sensitive and generally noncommutative. A cardinal measures size up to bijection, often identified with the least ordinal of that size. The successor cardinal $\kappa^+$ is the least cardinal larger than $\kappa$, while cofinality records the least order type of an unbounded subset. Do not confuse ordinal and cardinal arithmetic.
 
+## Cofinality examples
+
+The cofinality of $\omega$ is $\omega$, while the cofinality of a successor ordinal is one. An infinite cardinal is regular when its cofinality equals itself; $\aleph_0$ is regular, whereas $\aleph_\omega$ is singular with cofinality $\omega$. Cofinality measures how many smaller ordinals are needed to approach a limit and constrains unions and cardinal arithmetic.
+
+---
+
 ## Practice Problems
 
 1. Show that $\omega + 1 \neq \omega$ as ordinals but $|\omega+1| = |\omega|$ as cardinals.
@@ -36,7 +42,3 @@ An ordinal represents the order type of a well-ordered set; each ordinal is the 
 3. Order the ordinals $\omega \cdot 2$, $\omega + 3$, $2 \cdot \omega$ from smallest to largest.
 
 ---
-
-## Cofinality examples
-
-The cofinality of $\omega$ is $\omega$, while the cofinality of a successor ordinal is one. An infinite cardinal is regular when its cofinality equals itself; $\aleph_0$ is regular, whereas $\aleph_\omega$ is singular with cofinality $\omega$. Cofinality measures how many smaller ordinals are needed to approach a limit and constrains unions and cardinal arithmetic.

@@ -14,13 +14,6 @@ A chain complex has maps $d_n$ with $d_{n-1}d_n=0$; its homology is $H_n=\ker d_
 
 The snake lemma and five lemma organize diagram chases. Projective and injective resolutions define derived functors such as $\operatorname{Tor}$ and $\operatorname{Ext}$. Spectral sequences filter complicated computations through successive pages.
 
-## Practice Problems
-
-1. Compute the homology of a short complex of vector spaces.
-2. Explain why every short exact sequence of vector spaces splits.
-3. Compare projective and injective resolutions.
-4. Describe what a spectral-sequence page records.
-
 ## Related Topics
 
 [[14. Algebraic Topology]] · [[15. Abstract Algebra]] · [[16.CT.3 Limits & colimits]]
@@ -41,3 +34,12 @@ Review chain complexes and homology before learning diagram lemmas and resolutio
 ## A worked computation route
 
 To compute a derived functor, choose a projective or injective resolution, apply the functor degreewise, and compute homology. Use a short exact sequence to obtain a long exact sequence and reduce unknown terms. Spectral sequences enter when a filtration or double complex has multiple layers. Check resolution exactness and grading before interpreting the resulting groups.
+
+---
+
+## Practice Problems
+
+1. Compute the homology of a short complex of vector spaces.
+2. Explain why every short exact sequence of vector spaces splits.
+3. Compare projective and injective resolutions.
+4. Describe what a spectral-sequence page records.

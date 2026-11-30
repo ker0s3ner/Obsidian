@@ -27,6 +27,12 @@ $$\varphi(a) = \langle \pi_\varphi(a)\Omega, \Omega\rangle$$
 
 Given a state $\varphi$ on a unital $C^*$-algebra, define a positive semidefinite form $\langle a,b\rangle=\varphi(b^*a)$, quotient by its null space, and complete to a Hilbert space. Left multiplication induces a representation $\pi_\varphi$ with a cyclic vector $\xi_\varphi$ such that $\varphi(a)=\langle\pi_\varphi(a)\xi_\varphi,\xi_\varphi\rangle$. This turns abstract positive functionals into concrete operator models.
 
+## Example: evaluation on continuous functions
+
+For $C(X)$ and a point $x\in X$, evaluation $\varphi(f)=f(x)$ is a pure state. Its GNS Hilbert space is one-dimensional and the representation acts by evaluation at $x$. A probability measure instead gives a state $\varphi(f)=\int f\,d\mu$ and an $L^2(X,\mu)$ representation by multiplication operators. This recovers the classical measure model.
+
+---
+
 ## Practice Problems
 
 1. Verify $\langle a,b\rangle = \varphi(b^*a)$ is positive semi-definite using positivity of $\varphi$.
@@ -34,7 +40,3 @@ Given a state $\varphi$ on a unital $C^*$-algebra, define a positive semidefinit
 3. Compute the GNS representation for $A = \mathbb{C}^2$ and the state $\varphi(a,b) = a$.
 
 ---
-
-## Example: evaluation on continuous functions
-
-For $C(X)$ and a point $x\in X$, evaluation $\varphi(f)=f(x)$ is a pure state. Its GNS Hilbert space is one-dimensional and the representation acts by evaluation at $x$. A probability measure instead gives a state $\varphi(f)=\int f\,d\mu$ and an $L^2(X,\mu)$ representation by multiplication operators. This recovers the classical measure model.

@@ -14,13 +14,6 @@ A Lie group is both a smooth manifold and a group with smooth multiplication and
 
 The Lie correspondence turns homomorphisms into bracket-preserving linear maps. The Baker-Campbell-Hausdorff formula describes local group multiplication. Representations encode group symmetries as linear transformations.
 
-## Practice Problems
-
-1. Compute the Lie algebra of $GL_n(\mathbb{R})$.
-2. Show that an abelian Lie group has an abelian Lie algebra.
-3. Find the exponential of a diagonal $2\times2$ matrix.
-4. Explain why one-parameter subgroups are determined by tangent vectors at the identity.
-
 ## Related Topics
 
 [[4. Geometry]] · [[9. Linear Algebra]] · [[15. Abstract Algebra]]
@@ -41,3 +34,12 @@ Start with smooth group structure, tangent space, and one-parameter subgroups. D
 ## A practical study order
 
 Learn Lie group examples and tangent spaces first, then compute Lie algebras by differentiating matrix constraints. The exponential map recovers local one-parameter subgroups. Representations differentiate to Lie-algebra representations; homogeneous spaces encode transitive actions. Compact groups permit averaging and maximal-torus methods, while root systems organize semisimple classification. Always separate local algebra from global topology.
+
+---
+
+## Practice Problems
+
+1. Compute the Lie algebra of $GL_n(\mathbb{R})$.
+2. Show that an abelian Lie group has an abelian Lie algebra.
+3. Find the exponential of a diagonal $2\times2$ matrix.
+4. Explain why one-parameter subgroups are determined by tangent vectors at the identity.

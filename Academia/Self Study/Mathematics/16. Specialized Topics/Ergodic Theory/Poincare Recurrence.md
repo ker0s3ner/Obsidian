@@ -27,6 +27,12 @@ Applying this to $T^k$-iterates handles "infinitely often" rather than just "at 
 
 If $T$ preserves a finite measure, almost every point of a measurable set $A$ returns to $A$ infinitely often. The theorem does not say every point returns, nor does it provide a uniform bound on return time. The finite-measure hypothesis is essential; dissipative systems on infinite-measure spaces can have wandering sets of positive measure. Recurrence underlies the qualitative existence of recurrent trajectories in measure-preserving dynamics.
 
+## Return-time interpretation
+
+For almost every $x\in A$, there are arbitrarily large $n$ such that $T^nx\in A$. The first return time is finite almost everywhere on $A$, and Kac’s lemma relates its conditional mean to $1/\mu(A)$ in an ergodic probability-preserving system. Recurrence gives no universal bound for each individual point or a prescribed return interval.
+
+---
+
 ## Practice Problems
 
 1. Explain why finiteness of $\mu(X)$ is essential to the proof.
@@ -34,7 +40,3 @@ If $T$ preserves a finite measure, almost every point of a measurable set $A$ re
 3. Show that recurrence applies to any measurable set, not just "nice" ones.
 
 ---
-
-## Return-time interpretation
-
-For almost every $x\in A$, there are arbitrarily large $n$ such that $T^nx\in A$. The first return time is finite almost everywhere on $A$, and Kac’s lemma relates its conditional mean to $1/\mu(A)$ in an ergodic probability-preserving system. Recurrence gives no universal bound for each individual point or a prescribed return interval.

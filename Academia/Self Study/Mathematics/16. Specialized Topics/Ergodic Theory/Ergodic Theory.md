@@ -21,13 +21,6 @@ A measure-preserving system consists of a probability space $(X,\mathcal B,\mu)$
 The pointwise ergodic theorem states that for $f\in L^1$, the averages $N^{-1}\sum_{k=0}^{N-1}f(T^kx)$ converge almost everywhere to a $T$-invariant function. In an ergodic system the limit is the constant $\int f\,d\mu$. The theorem concerns almost-everywhere convergence, not necessarily convergence at every point or uniform convergence; unique ergodicity plus continuity on a compact space yields a stronger uniform statement.
 
 In examples, first verify measure preservation, then identify invariant sets or functions. For an irrational rotation of the circle, Lebesgue measure is invariant and the system is ergodic; Fourier modes provide a direct check that no nonconstant invariant $L^2$ function exists.
-## Practice Problems
-
-1. Verify that a rotation of the circle preserves Lebesgue measure.
-2. Distinguish recurrence, ergodicity, and mixing.
-3. Compute time averages for a periodic orbit.
-4. State Birkhoff's theorem and identify its hypotheses.
-
 ## Related Topics
 
 [[12. Analysis]] · [[10. Probability]] · [[20. Combinatorics]]
@@ -36,3 +29,12 @@ In examples, first verify measure preservation, then identify invariant sets or 
 
 - Peter Walters, *An Introduction to Ergodic Theory*
 - Manfred Einsiedler and Thomas Ward, *Ergodic Theory with a View Towards Number Theory*
+
+---
+
+## Practice Problems
+
+1. Verify that a rotation of the circle preserves Lebesgue measure.
+2. Distinguish recurrence, ergodicity, and mixing.
+3. Compute time averages for a periodic orbit.
+4. State Birkhoff's theorem and identify its hypotheses.

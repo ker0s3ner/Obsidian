@@ -29,6 +29,12 @@ $$\text{CH is independent of ZFC}$$
 
 The continuum hypothesis asserts $2^{\aleph_0}=\aleph_1$. Gödel showed that if ZF is consistent, then ZFC plus CH is consistent by working in the constructible universe; Cohen showed that if ZFC is consistent, then ZFC plus not-CH is consistent via forcing. Thus CH is independent of ZFC, assuming consistency. Independence does not mean the statement has no truth value in a chosen model of set theory.
 
+## Why CH matters
+
+CH fixes the size of the continuum at the first uncountable cardinal, but Cantor’s theorem alone only implies $2^{\aleph_0}>\aleph_0$. Under GCH, every infinite cardinal has the least possible power-set size allowed by Cantor. CH’s independence shows that basic set-theoretic axioms leave room for multiple cardinal-arithmetic patterns, motivating additional axioms and inner-model or forcing techniques.
+
+---
+
 ## Practice Problems
 
 1. Explain what it means for a statement to be independent of an axiom system.
@@ -36,7 +42,3 @@ The continuum hypothesis asserts $2^{\aleph_0}=\aleph_1$. Gödel showed that if 
 3. State GCH and explain how it generalizes CH.
 
 ---
-
-## Why CH matters
-
-CH fixes the size of the continuum at the first uncountable cardinal, but Cantor’s theorem alone only implies $2^{\aleph_0}>\aleph_0$. Under GCH, every infinite cardinal has the least possible power-set size allowed by Cantor. CH’s independence shows that basic set-theoretic axioms leave room for multiple cardinal-arithmetic patterns, motivating additional axioms and inner-model or forcing techniques.

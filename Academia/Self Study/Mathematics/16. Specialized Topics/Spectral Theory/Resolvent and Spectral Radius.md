@@ -25,6 +25,12 @@ This limit always exists (by submultiplicativity of the norm) and gives a comput
 
 The resolvent $R(\lambda,T)=(\lambda I-T)^{-1}$ is analytic on the resolvent set and satisfies $R(\lambda,T)-R(\mu,T)=(\mu-\lambda)R(\lambda,T)R(\mu,T)$. For bounded operators, the spectral radius obeys $r(T)=\lim_n\|T^n\|^{1/n}$. The Neumann series gives $(\lambda I-T)^{-1}=\sum_{n\ge0}T^n/\lambda^{n+1}$ when $|\lambda|>\|T\|$, proving the spectrum lies in the norm disk.
 
+## Example: powers of a diagonal operator
+
+For a diagonal operator on $\ell^2$ with diagonal entries $\lambda_n$, $\|T^k\|=\sup_n|\lambda_n|^k$ and the spectrum is the closure of the entries. Hence the spectral radius equals $\sup_n|\lambda_n|=\|T\|$. For nonnormal operators, the spectral radius can be strictly smaller than the norm, even though the spectral-radius formula still holds.
+
+---
+
 ## Practice Problems
 
 1. Verify the resolvent identity from the definition of $R(\lambda)$.
@@ -32,7 +38,3 @@ The resolvent $R(\lambda,T)=(\lambda I-T)^{-1}$ is analytic on the resolvent set
 3. Explain why $r(T) \leq \|T\|$ always holds.
 
 ---
-
-## Example: powers of a diagonal operator
-
-For a diagonal operator on $\ell^2$ with diagonal entries $\lambda_n$, $\|T^k\|=\sup_n|\lambda_n|^k$ and the spectrum is the closure of the entries. Hence the spectral radius equals $\sup_n|\lambda_n|=\|T\|$. For nonnormal operators, the spectral radius can be strictly smaller than the norm, even though the spectral-radius formula still holds.

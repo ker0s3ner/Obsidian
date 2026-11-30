@@ -25,6 +25,12 @@ Compact operators behave like finite matrices:
 
 For a compact operator on an infinite-dimensional Banach space, every nonzero spectral value is an eigenvalue of finite algebraic multiplicity, and the only possible accumulation point of eigenvalues is zero. The spectrum may still include zero even when zero is not an eigenvalue. This sharpens the finite-dimensional picture while compactness controls accumulation; self-adjointness is needed for an orthonormal eigenbasis.
 
+## Example: integral operators
+
+An integral operator $(Tf)(x)=\int_a^b k(x,y)f(y)dy$ with a square-integrable kernel is Hilbert–Schmidt and therefore compact on $L^2$. Approximating the kernel by finite sums of separated functions approximates $T$ by finite-rank operators. Compactness then forces the nonzero spectrum to consist of isolated eigenvalues with finite multiplicity.
+
+---
+
 ## Practice Problems
 
 1. Show every finite-rank operator is compact.
@@ -32,7 +38,3 @@ For a compact operator on an infinite-dimensional Banach space, every nonzero sp
 3. Verify a diagonal operator with eigenvalues $\lambda_n \to 0$ is compact.
 
 ---
-
-## Example: integral operators
-
-An integral operator $(Tf)(x)=\int_a^b k(x,y)f(y)dy$ with a square-integrable kernel is Hilbert–Schmidt and therefore compact on $L^2$. Approximating the kernel by finite sums of separated functions approximates $T$ by finite-rank operators. Compactness then forces the nonzero spectrum to consist of isolated eigenvalues with finite multiplicity.

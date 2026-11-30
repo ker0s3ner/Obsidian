@@ -18,13 +18,6 @@ The Gelfand representation identifies commutative unital $C^*$-algebras with con
 
 A norm-closed *-subalgebra of $B(H)$ is a $C^*$-algebra; a unital *-subalgebra closed in the weak operator topology is a von Neumann algebra. The weak closure is also the strong operator closure for a unital *-algebra by the bicommutant theorem. These closures capture different notions of convergence, so specify whether an algebra is closed in norm, strong, or weak topology.
 
-## Practice Problems
-
-1. Verify the $C^*$ identity for a matrix with the operator norm.
-2. Find the spectrum of a diagonal matrix.
-3. Explain why projections represent yes/no measurements.
-4. Compare norm, strong-operator, and weak-operator convergence.
-
 ## Related Topics
 
 [[9. Linear Algebra]] · [[12. Analysis]] · [[16. Specialized Topics/Spectral Theory]]
@@ -45,3 +38,12 @@ Review bounded operators, adjoints, and the spectral theorem first. Then compare
 ## A study path
 
 Learn $C^*$-algebra axioms and the continuous functional calculus before states and GNS representations. Von Neumann algebras add weak closure and projection lattices; type classification uses traces and modular theory. Group von Neumann algebras connect discrete group structure with operator algebra. Whenever taking limits, specify norm, strong, or weak topology; they generally produce different closures.
+
+---
+
+## Practice Problems
+
+1. Verify the $C^*$ identity for a matrix with the operator norm.
+2. Find the spectrum of a diagonal matrix.
+3. Explain why projections represent yes/no measurements.
+4. Compare norm, strong-operator, and weak-operator convergence.

@@ -23,6 +23,12 @@ If $X$ is a compact metric space and $T : X \to X$ is continuous, then there exi
 
 A probability measure $\mu$ is invariant under $T$ when $\mu(T^{-1}A)=\mu(A)$ for every measurable set. For continuous maps on compact metric spaces, invariant probability measures exist by taking weak-star limits of empirical orbit measures. This compactness argument proves existence but not uniqueness or ergodicity. Invariance of a density can often be checked through the change-of-variables formula.
 
+## Empirical measures
+
+For $x\in X$, define the empirical measure $\mu_N=N^{-1}\sum_{k=0}^{N-1}\delta_{T^kx}$. On compact metric spaces, weak-star limit points of these measures are invariant because shifting the sum changes only two endpoint terms divided by $N$. This is the Krylov–Bogolyubov existence argument. Limit points can depend on $x$ and on the subsequence.
+
+---
+
 ## Practice Problems
 
 1. Verify Lebesgue measure is invariant under an irrational rotation of the circle.
@@ -30,7 +36,3 @@ A probability measure $\mu$ is invariant under $T$ when $\mu(T^{-1}A)=\mu(A)$ fo
 3. Give an example of a continuous map on a non-compact space with no invariant probability measure.
 
 ---
-
-## Empirical measures
-
-For $x\in X$, define the empirical measure $\mu_N=N^{-1}\sum_{k=0}^{N-1}\delta_{T^kx}$. On compact metric spaces, weak-star limit points of these measures are invariant because shifting the sum changes only two endpoint terms divided by $N$. This is the Krylov–Bogolyubov existence argument. Limit points can depend on $x$ and on the subsequence.

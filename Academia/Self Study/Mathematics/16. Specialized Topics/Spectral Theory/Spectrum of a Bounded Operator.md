@@ -29,6 +29,12 @@ Its complement is the **resolvent set** $\rho(T)$.
 
 The resolvent set is open, and the resolvent map is analytic there. For complex Banach spaces the spectrum is nonempty compact and lies in $|\lambda|\le\|T\|$. Continuous spectrum means injective with dense non-surjective range; residual spectrum means range is not dense, with definitions sometimes varying in non-Banach settings. State the convention and check injectivity and range density separately.
 
+## Example: diagonal operators
+
+For $T(x_n)=(\lambda_nx_n)$ on $\ell^2$, the spectrum is the closure of the set of diagonal entries. A value $\lambda_n$ is an eigenvalue when it occurs as a coordinate, while a limit point of the entries may belong to the spectrum without being an eigenvalue. This distinguishes point spectrum from continuous spectrum in an explicit setting.
+
+---
+
 ## Practice Problems
 
 1. Show every eigenvalue lies in the spectrum.
@@ -36,7 +42,3 @@ The resolvent set is open, and the resolvent map is analytic there. For complex 
 3. Explain why $\sigma(T)$ is always closed and bounded.
 
 ---
-
-## Example: diagonal operators
-
-For $T(x_n)=(\lambda_nx_n)$ on $\ell^2$, the spectrum is the closure of the set of diagonal entries. A value $\lambda_n$ is an eigenvalue when it occurs as a coordinate, while a limit point of the entries may belong to the spectrum without being an eigenvalue. This distinguishes point spectrum from continuous spectrum in an explicit setting.

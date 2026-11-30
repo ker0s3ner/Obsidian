@@ -27,6 +27,12 @@ $$F \nvdash \text{Con}(F)$$
 
 Gödel encodes formulas and proofs as natural numbers so a theory can reason about its own syntax. The first incompleteness theorem applies to consistent, effectively axiomatized theories that represent enough arithmetic: some sentence is undecidable in that theory. The second theorem says such a theory cannot prove its own formalized consistency under standard derivability conditions. Neither result prevents stronger theories from proving statements independent of weaker ones.
 
+## Gödel sentence and theory dependence
+
+A Gödel sentence is constructed to assert, in a coded way, that it is not provable in a specified theory. If the theory is consistent and satisfies the required representability conditions, the sentence is independent under the standard strengthened hypotheses. The sentence is theory-relative: a stronger theory may prove it. Rosser’s refinement weakens the consistency assumption for the first theorem.
+
+---
+
 ## Practice Problems
 
 1. Explain the role of Gödel numbering in constructing the sentence $G$.
@@ -34,7 +40,3 @@ Gödel encodes formulas and proofs as natural numbers so a theory can reason abo
 3. Discuss why the second theorem is a strengthening rather than a separate result from the first.
 
 ---
-
-## Gödel sentence and theory dependence
-
-A Gödel sentence is constructed to assert, in a coded way, that it is not provable in a specified theory. If the theory is consistent and satisfies the required representability conditions, the sentence is independent under the standard strengthened hypotheses. The sentence is theory-relative: a stronger theory may prove it. Rosser’s refinement weakens the consistency assumption for the first theorem.

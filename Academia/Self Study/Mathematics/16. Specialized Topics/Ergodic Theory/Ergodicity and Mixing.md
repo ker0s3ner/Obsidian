@@ -37,6 +37,12 @@ Mixing $\implies$ weakly mixing $\implies$ ergodic, but none of the implications
 
 A measure-preserving system is ergodic when invariant sets have measure zero or one. It is mixing when $\mu(T^{-n}A\cap B)\to\mu(A)\mu(B)$ for measurable $A,B$, a strictly stronger property. Mixing implies ergodicity, while ergodicity does not imply mixing. Weak mixing is an intermediate notion characterized by ergodicity of the product system or vanishing of correlations on average.
 
+## An ergodic system that is not mixing
+
+An irrational rotation of the circle is ergodic with respect to Lebesgue measure but not mixing. The character $f(x)=e^{2\pi ix}$ evolves as $f(T^nx)=e^{2\pi in\alpha}f(x)$, so correlations retain modulus one instead of tending to zero. This explicit example shows that ergodicity rules out invariant sets, while mixing requires decay of correlations.
+
+---
+
 ## Practice Problems
 
 1. Show that mixing implies ergodic.
@@ -44,7 +50,3 @@ A measure-preserving system is ergodic when invariant sets have measure zero or 
 3. Prove that the doubling map $x \mapsto 2x \mod 1$ is mixing.
 
 ---
-
-## An ergodic system that is not mixing
-
-An irrational rotation of the circle is ergodic with respect to Lebesgue measure but not mixing. The character $f(x)=e^{2\pi ix}$ evolves as $f(T^nx)=e^{2\pi in\alpha}f(x)$, so correlations retain modulus one instead of tending to zero. This explicit example shows that ergodicity rules out invariant sets, while mixing requires decay of correlations.
