@@ -35,6 +35,18 @@ For an irrational rotation $T(x)=x+\alpha\pmod1$ of the circle with Lebesgue mea
 
 ---
 
+---
+
+## What the Limit Represents
+
+Let $(X,\mathcal B,\mu,T)$ be a probability-preserving system and $f\in L^1(\mu)$. Birkhoff's theorem says the time averages $N^{-1}\sum_{k=0}^{N-1}f(T^kx)$ converge for almost every $x$ to a $T$-invariant function. This limit is the conditional expectation of $f$ onto the invariant sigma-algebra. If the system is ergodic, every invariant integrable function is almost everywhere constant, so the limit equals $\int f\,d\mu$.
+
+For irrational rotation $T(x)=x+\alpha\pmod1$ of the circle with Lebesgue measure, ergodicity implies that for almost every starting point (in fact every point for continuous $f$ by unique ergodicity), averages of a continuous observable converge to its space average. The distinction between almost-everywhere and uniform convergence depends on the hypotheses and theorem used.
+
+The theorem applies to integrable observables, but the limit need not equal the global mean without ergodicity. Always identify the invariant sigma-algebra before interpreting the limiting value.
+
+---
+
 ## Practice Problems
 
 1. State the ergodic hypothesis precisely and explain why it's needed for the space-average conclusion.

@@ -29,6 +29,18 @@ For $x\in X$, define the empirical measure $\mu_N=N^{-1}\sum_{k=0}^{N-1}\delta_{
 
 ---
 
+---
+
+## Existence and Invariance Check
+
+For a continuous map $T$ on a compact metric space, invariant probability measures exist. Starting from a point $x$, form empirical measures $\mu_N=N^{-1}\sum_{k=0}^{N-1}\delta_{T^kx}$. Compactness gives a weak-* convergent subsequence; any limit is invariant because averaging shifts the sum by only the first and last terms, whose contribution vanishes as $N\to\infty$. This is the Krylov–Bogolyubov argument.
+
+An invariant measure satisfies $\mu(T^{-1}A)=\mu(A)$ for every measurable $A$. For an invertible measure-preserving transformation this is equivalent to preserving measure under $T$ itself. Existence does not imply uniqueness, ergodicity, or full support; these are separate properties.
+
+For the doubling map on the circle, Lebesgue measure is invariant because the two inverse branches each contract lengths by one half. Checking invariance on intervals and then extending to the generated sigma-algebra is a standard method.
+
+---
+
 ## Practice Problems
 
 1. Verify Lebesgue measure is invariant under an irrational rotation of the circle.

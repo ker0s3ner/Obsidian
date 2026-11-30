@@ -43,6 +43,18 @@ An irrational rotation of the circle is ergodic with respect to Lebesgue measure
 
 ---
 
+---
+
+## Relations Between the Properties
+
+Mixing implies weak mixing, and weak mixing implies ergodicity; converses fail in general. Ergodicity says invariant sets have measure zero or one. Mixing is stronger: for measurable $A,B$, $\mu(T^{-n}A\cap B)\to\mu(A)\mu(B)$. It describes asymptotic decorrelation, not just absence of invariant subsets.
+
+An irrational circle rotation is ergodic with respect to Lebesgue measure but not mixing: correlations of suitable Fourier characters keep oscillating rather than converging to the product. A Bernoulli shift is mixing. These examples show that an orbit can distribute evenly without losing all memory of its initial phase.
+
+For a measure-preserving map, ergodicity is equivalent to invariant $L^2$ functions being constant almost everywhere. Mixing can be tested through correlations of observables; for $f,g\in L^2$, $\int f\circ T^n\,g\,d\mu\to\int f\,d\mu\int g\,d\mu$.
+
+---
+
 ## Practice Problems
 
 1. Show that mixing implies ergodic.

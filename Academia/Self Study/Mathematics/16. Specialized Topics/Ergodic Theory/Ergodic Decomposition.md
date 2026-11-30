@@ -31,6 +31,18 @@ The ergodic components can be viewed through the invariant sigma-algebra: condit
 
 ---
 
+---
+
+## Decomposing an Invariant Measure
+
+For a standard Borel probability-preserving system, an invariant probability measure can be represented as an integral of ergodic invariant measures. Informally, first choose the ergodic component containing the point, then sample according to that component. For integrable $f$, the Birkhoff limit is the integral of $f$ against the component measure, so the decomposition explains why nonergodic time averages can depend on the starting component.
+
+A simple finite example is a map that fixes every point of a two-point space. Every probability mixture $p\delta_0+(1-p)\delta_1$ is invariant; the ergodic measures are the two point masses. The mixture decomposes into those ergodic components with weights $p$ and $1-p$.
+
+The decomposition is unique up to measure-theoretic equivalence under the standard hypotheses. It is not merely a decomposition of $X$ into disjoint invariant open sets; components can be measurable and defined modulo null sets.
+
+---
+
 ## Practice Problems
 
 1. Explain why the set of invariant measures is convex.

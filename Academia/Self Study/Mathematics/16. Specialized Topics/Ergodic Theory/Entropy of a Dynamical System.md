@@ -41,6 +41,18 @@ For a Bernoulli shift with symbol probabilities $p_1,\ldots,p_m$, the measure-th
 
 ---
 
+---
+
+## Computing Entropy from a Partition
+
+For a finite measurable partition $\mathcal P$, its Shannon entropy is $H(\mathcal P)=-\sum_{A\in\mathcal P}\mu(A)\log\mu(A)$. The joined partition $\mathcal P\vee T^{-1}\mathcal P\vee\cdots\vee T^{-(n-1)}\mathcal P$ records the length-$n$ name of an orbit. Its entropy per iterate tends to the entropy rate $h_\mu(T,\mathcal P)$; taking the supremum over finite partitions gives Kolmogorov–Sinai entropy.
+
+For a Bernoulli shift with symbol probabilities $p_1,\ldots,p_m$, the coordinate partition is generating and $h(T)=-\sum_i p_i\log p_i$. The uniform $m$-symbol shift has entropy $\log m$. Entropy therefore measures average information production, not geometric distance between points.
+
+The value depends on the logarithm base (bits for base 2, nats for base $e$), while zero versus positive entropy does not. Topological entropy is a related invariant defined without a chosen invariant measure; variational principles connect it to measure entropy under suitable compactness and continuity assumptions.
+
+---
+
 ## Practice Problems
 
 1. Compute $H(\mathcal{P})$ for a partition into $n$ equal-measure pieces.

@@ -33,6 +33,18 @@ For almost every $x\in A$, there are arbitrarily large $n$ such that $T^nx\in A$
 
 ---
 
+---
+
+## Measure-Theoretic Meaning
+
+If $T$ preserves a finite measure and $A$ is measurable, almost every point of $A$ returns to $A$ infinitely often. “Almost every” is essential: exceptional points may exist, and the theorem gives no uniform return-time bound. Applying the result to a countable basis of a compact metric space yields recurrence to every neighborhood for almost every point, under the corresponding full-measure conclusion.
+
+For an irrational rotation of the circle, every orbit is dense, so every point returns arbitrarily close to its starting point. Poincaré recurrence is weaker: it needs only finite invariant measure and does not imply dense orbits, minimality, or periodicity.
+
+The finite-measure assumption cannot simply be dropped. Translation by one on the real line with Lebesgue measure preserves an infinite measure but points do not return to bounded intervals. Recurrence follows from measure preservation plus the impossibility of infinitely many disjoint equal-measure iterates inside a finite-measure set.
+
+---
+
 ## Practice Problems
 
 1. Explain why finiteness of $\mu(X)$ is essential to the proof.
