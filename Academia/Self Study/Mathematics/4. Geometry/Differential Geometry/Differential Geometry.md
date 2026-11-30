@@ -30,3 +30,9 @@ The general theory of curves, surfaces, and manifolds using calculus — the cla
 ## From curves to global geometry
 
 Start with parametrized curves and surfaces to build intuition for tangent spaces and curvature. Manifolds and tangent bundles make these ideas coordinate-independent; Riemannian metrics and connections define geodesics and covariant differentiation. Curvature and Jacobi fields describe how nearby geodesics separate, while bundles and connections generalize the construction. Finish with global theorems linking curvature to topology. At each stage distinguish coordinate formulas from geometric definitions.
+
+---
+
+## How the unit is organized
+
+Curves and surfaces introduce arc length, curvature, and normal data. Manifolds and tangent bundles make these constructions coordinate-independent; Riemannian metrics and connections then define geodesics and covariant derivatives. Curvature and Jacobi fields describe local geodesic behavior, while fiber bundles and connections add global structure. Finish with curvature-topology theorems, always noting orientability, completeness, and boundary hypotheses.

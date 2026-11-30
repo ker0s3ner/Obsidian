@@ -24,3 +24,9 @@ The modern, scheme-theoretic reformulation of [[4.13 Algebraic Geometry (Classic
 
 > [!tip] Where This Leads
 > [[4.14.3 Schemes]] is the language everything else here is written in; it generalizes [[15. Abstract Algebra/15.2 Ring Theory]]'s $\text{Spec}$ construction to a full geometric theory.
+
+---
+
+## Local-to-global language
+
+Algebraic geometry translates equations into geometric spaces and geometric structure into rings, ideals, and modules. Affine schemes retain nilpotents and prime-ideal structure beyond classical point sets; localization studies neighborhoods around primes, and sheaves assemble local algebra. For classical problems, start with varieties and the Nullstellensatz; scheme-theoretic generalizations become necessary for arithmetic and families over non-algebraically-closed fields.
