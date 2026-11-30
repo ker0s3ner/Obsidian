@@ -21,6 +21,10 @@ Compact operators behave like finite matrices:
 
 ---
 
+## Riesz–Schauder picture
+
+For a compact operator on an infinite-dimensional Banach space, every nonzero spectral value is an eigenvalue of finite algebraic multiplicity, and the only possible accumulation point of eigenvalues is zero. The spectrum may still include zero even when zero is not an eigenvalue. This sharpens the finite-dimensional picture while compactness controls accumulation; self-adjointness is needed for an orthonormal eigenbasis.
+
 ## Practice Problems
 
 1. Show every finite-rank operator is compact.

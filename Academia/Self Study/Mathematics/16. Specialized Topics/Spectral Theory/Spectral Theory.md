@@ -14,6 +14,10 @@ The spectrum of $T$ is $\sigma(T)=\{\lambda:T-\lambda I\text{ is not invertible}
 
 The spectral theorem gives a functional calculus for normal operators. The spectral radius satisfies $r(T)=\lim_n\|T^n\|^{1/n}$. Compact self-adjoint operators have orthonormal eigenbases on the relevant subspace, with eigenvalues tending to zero.
 
+## Spectrum versus eigenvalues
+
+The spectrum consists of scalars for which $T-\lambda I$ is not boundedly invertible. Eigenvalues are only the point spectrum; operators may have continuous or residual spectrum without eigenvectors. For a bounded operator on a complex Banach space, the spectrum is nonempty and compact. Spectral theory relates these sets to operator behavior, but the decomposition depends strongly on normality, self-adjointness, compactness, and the space.
+
 ## Practice Problems
 
 1. Compute the spectrum of a triangular matrix.

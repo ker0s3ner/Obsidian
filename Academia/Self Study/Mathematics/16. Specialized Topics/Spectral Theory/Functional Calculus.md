@@ -21,6 +21,10 @@ This lets you make rigorous sense of expressions like $\sqrt{T}$, $e^{iT}$, or $
 
 ---
 
+## Polynomial and holomorphic calculus
+
+For a polynomial $p$, define $p(T)$ by substitution; spectral mapping gives $\sigma(p(T))=p(\sigma(T))$. For a holomorphic function near the spectrum, the contour integral $f(T)=\frac1{2\pi i}\int_\Gamma f(z)(zI-T)^{-1}dz$ extends this calculus. Functional calculi require hypotheses on the operator and domain of $f$; the bounded Borel calculus is available for normal operators on Hilbert space.
+
 ## Practice Problems
 
 1. Show $f(T)$ is self-adjoint whenever $f$ is real-valued.

@@ -25,6 +25,10 @@ Its complement is the **resolvent set** $\rho(T)$.
 
 ---
 
+## Resolvent set and spectral parts
+
+The resolvent set is open, and the resolvent map is analytic there. For complex Banach spaces the spectrum is nonempty compact and lies in $|\lambda|\le\|T\|$. Continuous spectrum means injective with dense non-surjective range; residual spectrum means range is not dense, with definitions sometimes varying in non-Banach settings. State the convention and check injectivity and range density separately.
+
 ## Practice Problems
 
 1. Show every eigenvalue lies in the spectrum.

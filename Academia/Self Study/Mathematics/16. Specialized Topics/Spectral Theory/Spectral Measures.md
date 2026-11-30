@@ -19,6 +19,10 @@ For a fixed vector $x \in H$, $\mu_x(A) = \langle E(A)x, x\rangle$ is an ordinar
 
 ---
 
+## Projection-valued measures
+
+A spectral measure assigns orthogonal projections $E(B)$ to Borel subsets of the spectrum, with countable additivity in the strong operator topology. A normal operator can be represented as $T=\int z\,dE(z)$. Scalar measures $\langle E(\cdot)x,x\rangle$ encode the behavior seen by each vector. This integral generalizes diagonalization to continuous spectrum.
+
 ## Practice Problems
 
 1. Verify $E(A)$ being a projection means $E(A)^2 = E(A) = E(A)^*$.

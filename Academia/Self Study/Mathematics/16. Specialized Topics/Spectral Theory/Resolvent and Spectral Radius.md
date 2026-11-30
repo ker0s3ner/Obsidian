@@ -21,6 +21,10 @@ This limit always exists (by submultiplicativity of the norm) and gives a comput
 
 ---
 
+## Resolvent identity
+
+The resolvent $R(\lambda,T)=(\lambda I-T)^{-1}$ is analytic on the resolvent set and satisfies $R(\lambda,T)-R(\mu,T)=(\mu-\lambda)R(\lambda,T)R(\mu,T)$. For bounded operators, the spectral radius obeys $r(T)=\lim_n\|T^n\|^{1/n}$. The Neumann series gives $(\lambda I-T)^{-1}=\sum_{n\ge0}T^n/\lambda^{n+1}$ when $|\lambda|>\|T\|$, proving the spectrum lies in the norm disk.
+
 ## Practice Problems
 
 1. Verify the resolvent identity from the definition of $R(\lambda)$.

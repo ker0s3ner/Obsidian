@@ -25,6 +25,10 @@ If additionally $T$ is compact, the **spectral theorem** gives an orthonormal ba
 
 ---
 
+## Reality and domain
+
+A bounded self-adjoint operator satisfies $T=T^*$ and has real spectrum. For an unbounded operator, self-adjointness is stronger than symmetry: the domains of $T$ and $T^*$ must coincide. This distinction is crucial in quantum mechanics, where self-adjointness guarantees a projection-valued spectral theorem and well-defined real measurements. Always state the operator domain.
+
 ## Practice Problems
 
 1. Show $\langle Tx,x\rangle \in \mathbb{R}$ for self-adjoint $T$.
