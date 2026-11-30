@@ -29,3 +29,9 @@ The Lie correspondence turns homomorphisms into bracket-preserving linear maps. 
 
 - Brian Hall, *Lie Groups, Lie Algebras, and Representations*
 - John M. Lee, *Introduction to Smooth Manifolds*
+
+---
+
+## Suggested route through the subject
+
+Start with smooth group structure, tangent space, and one-parameter subgroups. Differentiate to obtain Lie algebras and the bracket, then study representations and homogeneous spaces. Compactness makes averaging and maximal-torus methods available; root systems and Weyl groups then organize semisimple classification. In exercises, verify domains and subgroup hypotheses before using quotient manifolds, and distinguish local Lie-algebra information from global group topology.
