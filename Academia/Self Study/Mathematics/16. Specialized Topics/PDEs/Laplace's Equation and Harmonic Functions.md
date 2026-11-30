@@ -29,6 +29,10 @@ The inhomogeneous version $\Delta u = f$ models potentials with sources; its sol
 
 ---
 
+## Boundary values determine the interior
+
+A harmonic function satisfies $\Delta u=0$ and has the mean-value property. On a bounded domain, the maximum principle implies uniqueness for the Dirichlet problem under suitable regularity: two solutions with the same boundary values have zero difference. The Poisson formula solves the disk case explicitly. Existence for rough boundaries requires functional-analytic tools and cannot be inferred from uniqueness alone.
+
 ## Practice Problems
 
 1. Verify $u(x,y) = x^2 - y^2$ is harmonic in $\mathbb{R}^2$.

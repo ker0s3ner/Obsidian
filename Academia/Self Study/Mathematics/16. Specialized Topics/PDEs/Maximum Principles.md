@@ -21,6 +21,10 @@ For the heat equation on $\Omega \times (0,T]$, the maximum is attained either a
 
 ---
 
+## Interior extrema constrain solutions
+
+For elliptic operators with appropriate sign conditions, a solution cannot attain a strict interior maximum unless it is constant; parabolic maximum principles control extrema over space-time. These yield uniqueness, comparison, and bounds from boundary or initial data. The sign of the zeroth-order coefficient and boundary regularity matter. Weak maximum principles allow non-strict extrema; strong versions add connectedness and regularity hypotheses.
+
 ## Practice Problems
 
 1. Use the maximum principle to show the Dirichlet problem for $\Delta u = 0$ has a unique solution.

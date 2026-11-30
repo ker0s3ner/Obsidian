@@ -29,6 +29,10 @@ is classified by the sign of the discriminant $B^2 - 4AC$, exactly as for conic 
 
 ---
 
+## Principal symbol and type
+
+For $Au_{xx}+2Bu_{xy}+Cu_{yy}$ in two variables, the sign of $B^2-AC$ classifies the principal part as elliptic, parabolic, or hyperbolic, respectively. This is invariant under nonsingular coordinate changes up to scale. Elliptic equations model equilibrium, parabolic equations diffusion, and hyperbolic equations wave propagation. Lower-order terms and boundary conditions still affect solvability even after type is identified.
+
 ## Practice Problems
 
 1. Classify $u_{xx} - 4u_{xy} + 4u_{yy} = 0$.

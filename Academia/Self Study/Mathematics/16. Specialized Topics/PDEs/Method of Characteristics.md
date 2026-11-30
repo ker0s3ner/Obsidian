@@ -25,6 +25,10 @@ $$u(x,y) = f(x-y)$$
 
 ---
 
+## Characteristic curves
+
+For a first-order PDE $a(x,u)u_x+b(x,u)u_y=c(x,u)$, characteristic curves solve an ODE system along which the PDE reduces to ordinary differential equations. Initial data must be noncharacteristic for a local solution to be uniquely determined in the standard setting. Characteristics can intersect, creating shocks or loss of classical regularity in nonlinear equations. Check compatibility between the initial curve and the principal direction.
+
 ## Practice Problems
 
 1. Solve $u_x - 2u_y = 0$, $u(x,0) = \sin x$ using characteristics.

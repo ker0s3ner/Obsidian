@@ -14,6 +14,10 @@ The heat equation $u_t=\kappa\Delta u$ is parabolic, the wave equation $u_{tt}=c
 
 The maximum principle controls extrema of many elliptic and parabolic equations. Energy estimates establish uniqueness and stability. Fourier series, Green's functions, separation of variables, and the method of characteristics provide core solution techniques.
 
+## Classifying and solving a PDE
+
+A PDE relates a function of several variables to its partial derivatives. Record the order, linearity, coefficients, domain, initial data, and boundary conditions before selecting a method. Separation of variables is effective on domains with compatible boundaries; characteristics solve many first-order equations; energy methods establish uniqueness and stability. A formal solution is not a complete initial-boundary value solution until the data and regularity conditions are checked.
+
 ## Practice Problems
 
 1. Classify the heat, wave, and Laplace equations.

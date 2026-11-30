@@ -31,6 +31,10 @@ This makes sense for $u \in W^{1,2}(\Omega)$ even when $u$ isn't classically twi
 
 ---
 
+## Weak formulation and energy spaces
+
+A weak solution satisfies the PDE after multiplying by test functions and integrating by parts, shifting derivatives from the unknown to the test function. Sobolev spaces encode integrability of weak derivatives and make this formulation precise. For the Poisson equation, the bilinear form $\int\nabla u\cdot\nabla v$ is coercive on $H_0^1$, so Lax–Milgram gives a unique weak solution for suitable forcing. Weak regularity may be lower than classical differentiability.
+
 ## Practice Problems
 
 1. Show $|x|$ has a weak derivative on $(-1,1)$ despite not being differentiable at 0.

@@ -21,6 +21,10 @@ Even if $f$ is only bounded and measurable, $u(x,t)$ is $C^\infty$ for any $t > 
 
 ---
 
+## Smoothing and energy decay
+
+On a bounded domain, the heat equation $u_t=\kappa\Delta u$ with homogeneous Dirichlet boundary data can be expanded in Laplacian eigenfunctions, each mode decaying as $e^{-\kappa\lambda t}$. The maximum principle prevents new interior extrema, and energy decreases over time. On $\mathbb R^n$, convolution with the Gaussian heat kernel gives the solution for suitable initial data. Boundary conditions change the eigenbasis and long-term behavior.
+
 ## Practice Problems
 
 1. Verify $\Phi(x,t)$ solves the heat equation for $t > 0$.
