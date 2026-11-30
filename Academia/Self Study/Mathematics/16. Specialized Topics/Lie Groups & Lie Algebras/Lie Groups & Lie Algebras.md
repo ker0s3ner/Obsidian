@@ -37,6 +37,14 @@ Learn Lie group examples and tangent spaces first, then compute Lie algebras by 
 
 ---
 
+## Local-to-global checklist
+
+A Lie algebra calculation answers local questions near the identity. To recover global information, determine whether the group is connected or simply connected, identify the kernel of its exponential or covering map, and check its component group. For representations, differentiate first, then test whether the integrated representation descends through a covering kernel. For quotients, verify the subgroup is closed; for invariant tensors, verify isotropy invariance at the base point.
+
+These checks connect the main branches of the subject: brackets encode infinitesimal multiplication, roots organize semisimple brackets, representations linearize symmetries, and homogeneous spaces describe transitive actions. The hypotheses often discarded in informal summaries—compactness, connectedness, simple connectivity, and closedness—determine which theorem is available.
+
+---
+
 ## Practice Problems
 
 1. Compute the Lie algebra of $GL_n(\mathbb{R})$.
