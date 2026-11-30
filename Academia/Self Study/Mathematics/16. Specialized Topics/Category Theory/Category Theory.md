@@ -1,3 +1,5 @@
+## Category Theory
+
 Related: [[16. Specialized Topics]]
 
 ---
@@ -36,3 +38,11 @@ Yoneda's lemma identifies an object by the morphisms into or out of it. Adjuncti
 - Tom Leinster, *Basic Category Theory*
 - Emily Riehl, *Category Theory in Context*
 - Saunders Mac Lane, *Categories for the Working Mathematician*
+
+---
+
+## A Useful Order of Study
+
+Start with categories and functors, then natural transformations, since the latter compare functors. Limits and colimits describe universal constructions; adjunctions express universal relationships between functors. Monads package an adjunction's repeated structure. Yoneda turns natural transformations from representable functors into elements, while equivalences identify categories that have the same structure up to isomorphism. Monoidal categories add a coherent tensor product, and Kan extensions generalize the process of extending a functor.
+
+For each definition, translate the universal property into a concrete example in sets, groups, or vector spaces. Draw the relevant diagram and verify that each path has matching source and target. Distinguish equality from canonical isomorphism, and covariant from contravariant dependence; these bookkeeping steps prevent many sign and direction errors.
