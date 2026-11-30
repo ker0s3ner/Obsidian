@@ -19,6 +19,10 @@ If $X$ is a compact metric space and $T : X \to X$ is continuous, then there exi
 
 ---
 
+## Existence and invariance
+
+A probability measure $\mu$ is invariant under $T$ when $\mu(T^{-1}A)=\mu(A)$ for every measurable set. For continuous maps on compact metric spaces, invariant probability measures exist by taking weak-star limits of empirical orbit measures. This compactness argument proves existence but not uniqueness or ergodicity. Invariance of a density can often be checked through the change-of-variables formula.
+
 ## Practice Problems
 
 1. Verify Lebesgue measure is invariant under an irrational rotation of the circle.

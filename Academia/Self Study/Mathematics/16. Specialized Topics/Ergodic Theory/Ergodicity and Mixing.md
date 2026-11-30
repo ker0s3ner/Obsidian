@@ -33,6 +33,10 @@ Mixing $\implies$ weakly mixing $\implies$ ergodic, but none of the implications
 
 ---
 
+## Correlation decay
+
+A measure-preserving system is ergodic when invariant sets have measure zero or one. It is mixing when $\mu(T^{-n}A\cap B)\to\mu(A)\mu(B)$ for measurable $A,B$, a strictly stronger property. Mixing implies ergodicity, while ergodicity does not imply mixing. Weak mixing is an intermediate notion characterized by ergodicity of the product system or vanishing of correlations on average.
+
 ## Practice Problems
 
 1. Show that mixing implies ergodic.

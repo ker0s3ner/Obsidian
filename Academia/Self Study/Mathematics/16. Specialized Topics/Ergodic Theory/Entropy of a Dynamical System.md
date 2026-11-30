@@ -31,6 +31,10 @@ $h(T)$ measures the exponential growth rate of distinguishable orbit segments â€
 
 ---
 
+## Growth of information
+
+For a finite measurable partition $\mathcal P$, its entropy is $H(\mathcal P)=-\sum_{A\in\mathcal P}\mu(A)\log\mu(A)$. The entropy rate measures the asymptotic information per iterate in the joined partitions $\bigvee_{k=0}^{n-1}T^{-k}\mathcal P$. Kolmogorovâ€“Sinai entropy is the supremum over finite partitions. It is invariant under measure-theoretic isomorphism but can be infinite; logarithm base sets units.
+
 ## Practice Problems
 
 1. Compute $H(\mathcal{P})$ for a partition into $n$ equal-measure pieces.

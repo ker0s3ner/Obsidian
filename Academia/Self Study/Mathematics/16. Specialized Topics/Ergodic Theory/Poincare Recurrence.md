@@ -23,6 +23,10 @@ Applying this to $T^k$-iterates handles "infinitely often" rather than just "at 
 
 ---
 
+## Finite-measure recurrence
+
+If $T$ preserves a finite measure, almost every point of a measurable set $A$ returns to $A$ infinitely often. The theorem does not say every point returns, nor does it provide a uniform bound on return time. The finite-measure hypothesis is essential; dissipative systems on infinite-measure spaces can have wandering sets of positive measure. Recurrence underlies the qualitative existence of recurrent trajectories in measure-preserving dynamics.
+
 ## Practice Problems
 
 1. Explain why finiteness of $\mu(X)$ is essential to the proof.

@@ -25,6 +25,10 @@ Time averages equal space averages — the theorem's central slogan.
 
 ---
 
+## Invariant limit of averages
+
+For a measure-preserving transformation $T$ and $f\in L^1$, Birkhoff’s theorem says $A_Nf(x)=N^{-1}\sum_{k=0}^{N-1}f(T^kx)$ converges almost everywhere to a $T$-invariant function. Its integral equals $\int f\,d\mu$. If $T$ is ergodic, the limit is the constant integral almost everywhere. The conclusion is pointwise almost everywhere, not uniform; the maximal ergodic theorem is a key tool in the proof.
+
 ## Practice Problems
 
 1. State the ergodic hypothesis precisely and explain why it's needed for the space-average conclusion.

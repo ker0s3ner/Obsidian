@@ -21,6 +21,10 @@ Ergodic measures are the "extreme points" of the (convex) set of invariant measu
 
 ---
 
+## Decomposing invariant measures
+
+Under standard hypotheses for a Borel action on a suitable space, an invariant probability measure can be represented as an integral of ergodic invariant measures. This expresses a nonergodic system as a statistical mixture of its ergodic components. The decomposition is unique up to measure-theoretic equivalence, but pointwise invariant functions and the underlying topology require care. Ergodic components are not necessarily closed invariant subsets.
+
 ## Practice Problems
 
 1. Explain why the set of invariant measures is convex.
