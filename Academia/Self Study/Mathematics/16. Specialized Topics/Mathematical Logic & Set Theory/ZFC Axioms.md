@@ -35,6 +35,18 @@ Pairing, union, power set, and infinity build basic set constructions; separatio
 
 ---
 
+---
+
+## Cumulative Hierarchy and the Set/Proper-Class Distinction
+
+The cumulative hierarchy is built in stages: $V_0=\varnothing$, $V_{\alpha+1}=\mathcal P(V_\alpha)$, and at a limit ordinal $\lambda$, $V_\lambda=\bigcup_{\beta<\lambda}V_\beta$. Every set appears at some stage. This staged construction explains why Separation forms subsets only from an existing set and why unrestricted comprehension is unavailable.
+
+The collection of all sets is a proper class, not a set; if it were a set, Russell's construction would produce a contradiction. The empty set axiom is often listed separately, but it follows from Infinity plus Separation in common presentations, explaining why axiom counts vary. Separation and Replacement are axiom schemas, each representing infinitely many first-order axioms.
+
+Foundation rules out descending membership chains in the usual well-founded universe, but it is independent of many basic set constructions and can be replaced in alternative set theories. Choice is likewise independent of the ZF axioms, so results using it should be labeled.
+
+---
+
 ## Practice Problems
 
 1. Derive a contradiction from unrestricted comprehension using Russell's paradox.

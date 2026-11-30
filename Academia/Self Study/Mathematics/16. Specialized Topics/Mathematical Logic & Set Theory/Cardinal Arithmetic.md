@@ -32,6 +32,19 @@ Cardinals compare sizes up to bijection. For finite cardinals, addition and mult
 Exponentiation behaves differently: $2^\kappa$ is strictly larger than $\kappa$ by Cantor's theorem, and $\kappa^\lambda$ need not be determined by the basic arithmetic laws. The continuum hypothesis asks whether $2^{\aleph_0}=\aleph_1$; it is independent of ZFC if ZFC is consistent. Keep cardinal exponentiation distinct from ordinal exponentiation, which is not commutative and tracks order type.
 
 A useful proof technique is to build explicit injections in both directions and apply Cantor–Bernstein to obtain a bijection. For sums and products of infinite cardinals, choice permits well-ordering and transfinite arguments; state the choice assumptions when they matter.
+
+---
+
+## Countable Examples and Cantor–Bernstein
+
+An explicit bijection $\mathbb N\sqcup\mathbb N\to\mathbb N$ can send $(0,n)$ to $2n$ and $(1,n)$ to $2n+1$, proving $\aleph_0+\aleph_0=\aleph_0$. Pairing natural numbers by a diagonal enumeration gives $\aleph_0\cdot\aleph_0=\aleph_0$. Under the axiom of choice, the general theorem extends this collapse to infinite cardinals; without choice, infinite sets need not be well-orderable and the usual proof may fail.
+
+Cantor–Bernstein says injections $A\hookrightarrow B$ and $B\hookrightarrow A$ imply a bijection. It is often the cleanest way to compare cardinalities without constructing a bijection directly. Cantor's diagonal argument, by contrast, proves strict inequality between a set and its power set.
+
+Ordinal arithmetic records order type and does not obey these cardinal identities: $\omega+1>\omega$, while their cardinalities are equal. Keep the two operations separate in calculations.
+
+---
+
 ## Practice Problems
 
 1. Show $\aleph_0 + \aleph_0 = \aleph_0$ by an explicit bijection.

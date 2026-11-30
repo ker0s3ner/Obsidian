@@ -35,6 +35,18 @@ Start with formal languages and proof systems, then model theory and computabili
 
 ---
 
+---
+
+## Syntax, Models, and Metatheory
+
+A formal language specifies symbols and formation rules; a theory is a set of sentences in that language. A structure interprets the nonlogical symbols over a domain. A sentence is valid if true in every structure, satisfiable if true in at least one, and provable if derivable from stated axioms by a proof system. Soundness says provability implies semantic consequence; completeness says semantic consequence implies provability for first-order logic.
+
+The compactness theorem says a first-order theory has a model whenever each finite subset has a model. It is a metatheorem about the logic, not the topological compactness of a particular set. For example, compactness can produce a nonstandard model of arithmetic by adding a constant larger than every standard numeral: each finite subset is satisfiable, so the whole theory is satisfiable.
+
+When proving consistency or independence, state the metatheory and the axiom system under discussion. A model of a theory is an object studied in the metatheory; keeping these levels separate prevents circular arguments.
+
+---
+
 ## Practice Problems
 
 1. Translate a quantified English statement into first-order notation.

@@ -4,7 +4,7 @@ Related: [[Propositional and Predicate Logic]] · [[ZFC Axioms]] · [[18. Mathem
 
 ## First Incompleteness Theorem
 
-Any consistent formal system $F$ strong enough to express basic arithmetic contains a sentence $G$ that is **true but unprovable** in $F$:
+Any consistent, effectively axiomatized theory $F$ strong enough to represent basic arithmetic has a sentence independent of $F$ (Rosser’s refinement gives this under consistency alone). Under soundness assumptions, the independent sentence is true in the standard model:
 
 $$F \nvdash G \quad \text{and} \quad F \nvdash \neg G$$
 
@@ -25,11 +25,23 @@ $$F \nvdash \text{Con}(F)$$
 
 ## Arithmetization and consistency
 
-Gödel encodes formulas and proofs as natural numbers so a theory can reason about its own syntax. The first incompleteness theorem applies to consistent, effectively axiomatized theories that represent enough arithmetic: some sentence is undecidable in that theory. The second theorem says such a theory cannot prove its own formalized consistency under standard derivability conditions. Neither result prevents stronger theories from proving statements independent of weaker ones.
+Gödel encodes formulas and proofs as natural numbers so a theory can reason about its own syntax. The first incompleteness theorem applies to consistent, effectively axiomatized theories that represent enough arithmetic: some sentence is undecidable in that theory. For Gödel’s original sentence, deriving unprovability of its negation requires a stronger assumption such as $\omega$-consistency; Rosser’s refinement reduces the requirement to consistency. The second theorem says such a theory cannot prove its own formalized consistency under standard derivability conditions. Neither result prevents stronger theories from proving statements independent of weaker ones.
 
 ## Gödel sentence and theory dependence
 
 A Gödel sentence is constructed to assert, in a coded way, that it is not provable in a specified theory. If the theory is consistent and satisfies the required representability conditions, the sentence is independent under the standard strengthened hypotheses. The sentence is theory-relative: a stronger theory may prove it. Rosser’s refinement weakens the consistency assumption for the first theorem.
+
+---
+
+---
+
+## Hypotheses and the Meaning of Truth
+
+The first incompleteness theorem applies to a consistent, effectively axiomatized theory that can represent enough elementary arithmetic. Rosser's refinement yields an independent sentence under consistency alone. Gödel's original self-referential sentence requires a stronger assumption, such as $\omega$-consistency, to guarantee that its negation is not provable. If the theory is sound for arithmetic, the independent sentence is true in the standard natural numbers, but truth in the standard model is not the same as provability from the theory.
+
+The second theorem requires the theory to formalize its own proof predicate and satisfy standard derivability conditions. It then cannot prove its arithmetized consistency statement if it is consistent. A stronger metatheory may prove the weaker theory consistent, but that shifts the question to the stronger theory's own consistency.
+
+These theorems do not say that every mathematical question is undecidable or that formal proof is useless. They identify a limit for each sufficiently expressive consistent effective system; adding the independent sentence as an axiom creates a stronger system with new limits.
 
 ---
 

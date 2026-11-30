@@ -35,6 +35,18 @@ The cofinality of $\omega$ is $\omega$, while the cofinality of a successor ordi
 
 ---
 
+---
+
+## Ordinal Arithmetic versus Cardinality
+
+Ordinal addition concatenates well-orders. Thus $1+\omega=\omega$ but $\omega+1$ is strictly larger than $\omega$: placing one point before an infinite sequence can be absorbed, while appending one point creates a new last element. Similarly, $2\cdot\omega=\omega$ as an order type of two successive copies of $\omega$, but $\omega\cdot2$ has two successive infinite blocks and is larger. Ordinal multiplication is not commutative.
+
+Cardinality forgets order. Both $\omega$ and $\omega+1$ are countably infinite, so their cardinal is $\aleph_0$. Under choice, every set is bijective with a unique initial ordinal, allowing cardinals to be represented by ordinals; without choice, not every cardinal is well-orderable.
+
+Cofinality measures how long an increasing sequence must be to be unbounded. $\operatorname{cf}(\omega)=\omega$, while $\operatorname{cf}(\omega_1)=\omega_1$. A limit ordinal can have smaller cofinality than its cardinality, as $\operatorname{cf}(\omega_\omega)=\omega$ illustrates.
+
+---
+
 ## Practice Problems
 
 1. Show that $\omega + 1 \neq \omega$ as ordinals but $|\omega+1| = |\omega|$ as cardinals.

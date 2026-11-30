@@ -35,6 +35,18 @@ CH fixes the size of the continuum at the first uncountable cardinal, but Cantor
 
 ---
 
+---
+
+## Relative Consistency and Forcing
+
+Gödel's constructible universe $L$ is an inner model of ZF in which the axiom of choice and GCH hold. Thus if ZFC is consistent, so is ZFC+CH. Cohen forcing constructs generic extensions in which the continuum is larger than $\aleph_1$; this gives relative consistency of ZFC+$\neg$CH, assuming ZFC is consistent. Independence is therefore conditional on consistency and on the chosen formal axioms.
+
+Cantor's theorem gives only $2^{\aleph_0}>\aleph_0$; it does not determine whether the continuum is $\aleph_1$, $\aleph_2$, or a larger cardinal. Forcing changes the set-theoretic universe while preserving the axioms whose consistency is being analyzed. It is not a contradiction to have different models satisfying the same axioms with different continuum sizes.
+
+CH is neither proved nor disproved by ZFC, assuming consistency. Additional axioms can settle it, but such principles extend the foundational assumptions and should be stated explicitly.
+
+---
+
 ## Practice Problems
 
 1. Explain what it means for a statement to be independent of an axiom system.
