@@ -35,6 +35,16 @@ For $T(x_n)=(\lambda_nx_n)$ on $\ell^2$, the spectrum is the closure of the set 
 
 ---
 
+## A complete diagonal example
+
+For $T(x_n)=(\lambda_nx_n)$ on $\ell^2$, $T-\mu I$ is invertible exactly when $\inf_n|\lambda_n-\mu|>0$. Consequently $\sigma(T)=\overline{\{\lambda_n:n\ge1\}}$. If the entries are distinct and converge to $0$, then $0$ is in the spectrum but is not an eigenvalue. The range of $T$ is not closed when the entries approach zero, while its range is dense if every entry is nonzero; under the stated convention, zero is then continuous spectrum.
+
+The common partition is: point spectrum means failure of injectivity; continuous spectrum means injectivity with dense but non-surjective range; residual spectrum means injectivity with non-dense range. For a bounded operator on a Banach space, a non-surjective operator with dense range has nonclosed range by the bounded inverse theorem. Some texts package the definitions differently, so state the chosen convention.
+
+Nonemptiness of the spectrum requires a complex Banach space. Over a real Banach space the spectrum is normally defined after complexification. Compactness of $\sigma(T)$ follows from closedness and the Neumann-series bound; it is not a claim that every spectral value has an eigenvector.
+
+---
+
 ## Practice Problems
 
 1. Show every eigenvalue lies in the spectrum.

@@ -35,6 +35,16 @@ A densely defined symmetric operator may have multiple self-adjoint extensions o
 
 ---
 
+## Quadratic forms and spectral bounds
+
+For bounded self-adjoint $T$, $\langle Tx,xangle$ is real. Moreover, $T\ge0$ (meaning $\langle Tx,xangle\ge0$ for every $x$) exactly when $\sigma(T)\subseteq[0,\infty)$. If $mI\le T\le MI$, then $\sigma(T)\subseteq[m,M]$ and $\|T\|=\max_{\lambda\in\sigma(T)}|\lambda|$. These statements let one translate operator inequalities into scalar bounds via the spectral theorem.
+
+Consider multiplication by $x$ on $L^2([0,1])$: $(Tf)(x)=xf(x)$. This is bounded and self-adjoint, with spectrum $[0,1]$, but it has no eigenvectors except zero because a nonzero $L^2$ function cannot be supported on a single level set of measure zero. Self-adjoint operators therefore need not have an eigenbasis; the spectral measure handles continuous spectrum.
+
+For unbounded examples such as $-i\,d/dx$, symmetry depends on integration by parts and the boundary conditions in the domain. Different domains can produce different self-adjoint extensions and spectra. State the Hilbert space, action, and domain together whenever discussing an unbounded operator.
+
+---
+
 ## Practice Problems
 
 1. Show $\langle Tx,x\rangle \in \mathbb{R}$ for self-adjoint $T$.

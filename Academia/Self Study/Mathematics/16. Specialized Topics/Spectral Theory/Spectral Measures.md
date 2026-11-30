@@ -29,6 +29,17 @@ For a vector $x$, define $\mu_x(B)=\langle E(B)x,x\rangle$. Then $\|f(T)x\|^2=\i
 
 ---
 
+## Support, atoms, and projection identities
+
+For $x\in H$, the scalar measure $\mu_x(B)=\langle E(B)x,xangle$ has total mass $\|x\|^2$. The support of this measure records which parts of the spectrum are visible to $x$; the union over all vectors detects the operator's spectrum. An atom satisfies $E(\{\lambda\})x
+e0$ and corresponds to the component of $x$ in the eigenspace at $\lambda$; a continuous spectral measure can have no atoms even though its support is nonempty.
+
+Countable additivity is strong-operator additivity: for disjoint $B_j$, the partial sums $\sum_{j\le N}E(B_j)x$ converge in norm to $E(\cup_jB_j)x$ for every $x$. It is generally not norm convergence. Orthogonality of disjoint spectral projections gives $E(B)E(C)=0$ when $B\cap C=arnothing$, and more generally $E(B)E(C)=E(B\cap C)$.
+
+The multiplication operator $Tf(x)=xf(x)$ on $L^2([0,1])$ has $E(B)f=1_Bf$. Thus $\mu_f(B)=\int_B|f(x)|^2dx$ and $T=\int_0^1x\,dE(x)$. This concrete model explains how a projection-valued measure describes continuous spectrum without a sum of eigenvectors.
+
+---
+
 ## Practice Problems
 
 1. Verify $E(A)$ being a projection means $E(A)^2 = E(A) = E(A)^*$.

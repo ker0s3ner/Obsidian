@@ -31,6 +31,16 @@ For a diagonal operator on $\ell^2$ with diagonal entries $\lambda_n$, $\|T^k\|=
 
 ---
 
+## Resolvent estimates and a shift example
+
+With the convention $R(\lambda,T)=(\lambda I-T)^{-1}$, the Neumann series converges in operator norm for $|\lambda|>\|T\|$, so $\sigma(T)\subseteq\{\lambda:|\lambda|\le\|T\|\}$. Near any resolvent point, a second Neumann-series argument proves that the resolvent set is open and $R$ is analytic. Keep the sign convention fixed: using $(T-\lambda I)^{-1}$ reverses the sign in the resolvent identity.
+
+For the unilateral shift $Se_n=e_{n+1}$ on $\ell^2$, $\|S^n\|=1$, hence $r(S)=1$. Its spectrum is the closed unit disk, although its point spectrum is empty: solving $Sx=\lambda x$ forces $x_1=0$ and then every coordinate to vanish. This illustrates both the spectral-radius formula and why the spectrum is larger than the set of eigenvalues.
+
+Submultiplicativity makes $a_n=\|T^n\|$ submultiplicative; applying the infimum argument to $\log a_n$ (or the standard spectral-radius theorem) gives the limit $\lim_n\|T^n\|^{1/n}$. It can be strictly smaller than $\|T\|$: a nonzero nilpotent operator has spectral radius $0$ but positive norm.
+
+---
+
 ## Practice Problems
 
 1. Verify the resolvent identity from the definition of $R(\lambda)$.

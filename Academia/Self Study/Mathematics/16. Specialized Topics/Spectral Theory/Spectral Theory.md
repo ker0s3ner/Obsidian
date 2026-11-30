@@ -35,6 +35,14 @@ Use the bounded-operator spectrum as the starting point, then add structure: com
 
 ---
 
+## Three model operators
+
+These examples separate the main spectral notions. A diagonal matrix has only point spectrum and an orthonormal eigenbasis. The unilateral shift on $\ell^2$ has spectrum the closed unit disk but no eigenvalues. Multiplication by $x$ on $L^2([0,1])$ is self-adjoint with spectrum $[0,1]$ and no eigenvectors. Thus spectral theorem, compactness, and eigenvector decompositions are related but not interchangeable.
+
+A useful workflow is to check first whether the space is complex and whether the operator is bounded. Then identify normality or self-adjointness (for a projection-valued spectral theorem), and compactness (for discrete nonzero spectrum). For an unbounded operator, specify its domain and prove it is closed or self-adjoint before invoking the corresponding theorem. These checks determine whether to use eigenvectors, resolvents, or a spectral measure.
+
+---
+
 ## Practice Problems
 
 1. Compute the spectrum of a triangular matrix.

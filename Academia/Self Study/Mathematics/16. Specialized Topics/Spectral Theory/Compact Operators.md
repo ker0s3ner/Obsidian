@@ -31,6 +31,18 @@ An integral operator $(Tf)(x)=\int_a^b k(x,y)f(y)dy$ with a square-integrable ke
 
 ---
 
+## A diagonal model and the role of zero
+
+On $\ell^2$, let $Te_n=\lambda_ne_n$ with $\lambda_n	o0$. Truncating to the first $N$ coordinates gives finite-rank operators $T_N$, and $\|T-T_N\|=\sup_{n>N}|\lambda_n|	o0$, so $T$ is compact. Its nonzero eigenvalues are the nonzero diagonal entries (with their multiplicities); zero is in the spectrum because $T_N$ cannot be bounded below on the tail. It may or may not be an eigenvalue: if every $\lambda_n
+e0$, then $\ker T=\{0\}$, even though $0\in\sigma(T)$.
+
+For a compact self-adjoint operator, the nonzero eigenspaces are mutually orthogonal and span $\overline{\operatorname{ran}T}=(\ker T)^\perp$. An orthonormal basis of the whole space consists of these eigenvectors together with a basis of $\ker T$; compactness alone does not imply a basis of eigenvectors, and on a general Banach space there need not be an orthonormal basis at all.
+
+The Fredholm alternative says that for compact $K$ on a Banach space and $\lambda
+e0$, injectivity of $I-\lambda K$ is equivalent to surjectivity (and hence bounded invertibility). This is the useful solvability test for equations such as $x-\lambda Kx=y$; the excluded value $\lambda=0$ corresponds to the identity and is trivial.
+
+---
+
 ## Practice Problems
 
 1. Show every finite-rank operator is compact.
