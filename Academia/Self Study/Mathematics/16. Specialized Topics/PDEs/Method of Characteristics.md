@@ -34,3 +34,9 @@ For a first-order PDE $a(x,u)u_x+b(x,u)u_y=c(x,u)$, characteristic curves solve 
 1. Solve $u_x - 2u_y = 0$, $u(x,0) = \sin x$ using characteristics.
 2. Explain why characteristics can cross for nonlinear first-order PDEs, producing shocks.
 3. Find the characteristic curves for $x u_x + y u_y = u$.
+
+---
+
+## Example: transport equation
+
+For $u_t+c u_x=0$ with initial data $u(0,x)=f(x)$, characteristics satisfy $x(t)=x_0+ct$ and $u$ is constant along them, giving $u(t,x)=f(x-ct)$. For nonlinear transport, characteristic speeds can depend on $u$, causing curves to cross and classical solutions to break down. Entropy or weak solutions are then needed.

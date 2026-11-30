@@ -34,3 +34,9 @@ The continuum hypothesis asserts $2^{\aleph_0}=\aleph_1$. Gödel showed that if 
 1. Explain what it means for a statement to be independent of an axiom system.
 2. Why does Gödel's consistency result use the constructible universe $L$?
 3. State GCH and explain how it generalizes CH.
+
+---
+
+## Why CH matters
+
+CH fixes the size of the continuum at the first uncountable cardinal, but Cantor’s theorem alone only implies $2^{\aleph_0}>\aleph_0$. Under GCH, every infinite cardinal has the least possible power-set size allowed by Cantor. CH’s independence shows that basic set-theoretic axioms leave room for multiple cardinal-arithmetic patterns, motivating additional axioms and inner-model or forcing techniques.

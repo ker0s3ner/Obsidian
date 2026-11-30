@@ -35,3 +35,9 @@ The snake lemma and five lemma organize diagram chases. Projective and injective
 ## From exact sequences to derived methods
 
 Review chain complexes and homology before learning diagram lemmas and resolutions. Compare projective and injective resolutions, then compute Ext, Tor, and group cohomology. Long exact sequences turn short exact input into calculable relations; spectral sequences organize filtrations when one exact sequence is not enough. Keep chain versus cochain grading and variance explicit, and verify exactness at every term in diagram chases.
+
+---
+
+## A worked computation route
+
+To compute a derived functor, choose a projective or injective resolution, apply the functor degreewise, and compute homology. Use a short exact sequence to obtain a long exact sequence and reduce unknown terms. Spectral sequences enter when a filtration or double complex has multiple layers. Check resolution exactness and grading before interpreting the resulting groups.

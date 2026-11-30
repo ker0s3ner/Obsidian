@@ -34,3 +34,9 @@ An ordinal represents the order type of a well-ordered set; each ordinal is the 
 1. Show that $\omega + 1 \neq \omega$ as ordinals but $|\omega+1| = |\omega|$ as cardinals.
 2. Explain why every finite ordinal equals its own cardinality.
 3. Order the ordinals $\omega \cdot 2$, $\omega + 3$, $2 \cdot \omega$ from smallest to largest.
+
+---
+
+## Cofinality examples
+
+The cofinality of $\omega$ is $\omega$, while the cofinality of a successor ordinal is one. An infinite cardinal is regular when its cofinality equals itself; $\aleph_0$ is regular, whereas $\aleph_\omega$ is singular with cofinality $\omega$. Cofinality measures how many smaller ordinals are needed to approach a limit and constrains unions and cardinal arithmetic.

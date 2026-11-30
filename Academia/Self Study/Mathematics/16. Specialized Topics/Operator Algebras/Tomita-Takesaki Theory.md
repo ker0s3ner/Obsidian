@@ -32,3 +32,9 @@ For a von Neumann algebra with a cyclic separating vector $\Omega$, the closure 
 1. Explain why $\Omega$ must be both cyclic and separating for the construction to work.
 2. Show $J^2 = 1$ (an antiunitary involution) follows from the definition of $S$.
 3. Look up the KMS condition and its relation to $\sigma_t$.
+
+---
+
+## Finite-dimensional intuition
+
+For the algebra of all matrices with a faithful density matrix $\rho$, the modular automorphism group associated to the state $\varphi(x)=\operatorname{Tr}(\rho x)$ is $\sigma_t(x)=\rho^{it}x\rho^{-it}$. The general Tomita–Takesaki theorem extends this inner evolution to arbitrary von Neumann algebras with a cyclic separating vector, where the modular flow need not be inner within the algebra.

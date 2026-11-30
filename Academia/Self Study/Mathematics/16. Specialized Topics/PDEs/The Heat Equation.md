@@ -30,3 +30,9 @@ On a bounded domain, the heat equation $u_t=\kappa\Delta u$ with homogeneous Dir
 1. Verify $\Phi(x,t)$ solves the heat equation for $t > 0$.
 2. Show $\int_{\mathbb{R}^n} \Phi(x,t)\,dx = 1$ for all $t > 0$ (conservation of total heat).
 3. Explain why solving the heat equation backward in time is ill-posed.
+
+---
+
+## Fundamental solution
+
+On $\mathbb R^n$, the heat kernel is $G_t(x)=(4\pi\kappa t)^{-n/2}e^{-|x|^2/(4\kappa t)}$. The solution is $u(t)=G_t*f$, so initial data are smoothed instantly for every $t>0$. The kernel has total mass one and satisfies the semigroup law $G_t*G_s=G_{t+s}$. Boundary conditions alter this representation.

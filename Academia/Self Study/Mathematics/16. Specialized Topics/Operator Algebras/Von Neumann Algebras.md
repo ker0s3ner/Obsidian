@@ -35,3 +35,9 @@ For a unital *-subalgebra $M\subseteq B(H)$, the bicommutant theorem identifies 
 1. Show that $B(H)$ itself is a von Neumann algebra.
 2. Verify $M' $ is always weakly closed, for any subalgebra $M$.
 3. Explain why $L^\infty(X,\mu)$ acting by multiplication on $L^2(X,\mu)$ is a von Neumann algebra.
+
+---
+
+## Example: multiplication and commutants
+
+On $L^2(X,\mu)$, bounded multiplication operators by $L^\infty$ functions form a commutative von Neumann algebra under standard hypotheses. Its commutant is itself when the representation has the usual multiplicity-one form. The bicommutant theorem turns this commutation property into a characterization of the weak closure.

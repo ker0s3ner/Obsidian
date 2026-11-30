@@ -39,3 +39,9 @@ A norm-closed *-subalgebra of $B(H)$ is a $C^*$-algebra; a unital *-subalgebra c
 ## A route through operator algebras
 
 Review bounded operators, adjoints, and the spectral theorem first. Then compare $C^*$-algebras, where norm closure controls the algebra, with von Neumann algebras, where weak operator closure is central. States and GNS representations turn positive functionals into Hilbert-space models; projections encode decompositions and measurements. Distinguish norm, strong, and weak operator topologies whenever taking limits, since they yield different closures.
+
+---
+
+## A study path
+
+Learn $C^*$-algebra axioms and the continuous functional calculus before states and GNS representations. Von Neumann algebras add weak closure and projection lattices; type classification uses traces and modular theory. Group von Neumann algebras connect discrete group structure with operator algebra. Whenever taking limits, specify norm, strong, or weak topology; they generally produce different closures.

@@ -32,3 +32,9 @@ Given a state $\varphi$ on a unital $C^*$-algebra, define a positive semidefinit
 1. Verify $\langle a,b\rangle = \varphi(b^*a)$ is positive semi-definite using positivity of $\varphi$.
 2. Explain the role of the cyclic vector $\Omega$ in recovering $\varphi$ from $\pi_\varphi$.
 3. Compute the GNS representation for $A = \mathbb{C}^2$ and the state $\varphi(a,b) = a$.
+
+---
+
+## Example: evaluation on continuous functions
+
+For $C(X)$ and a point $x\in X$, evaluation $\varphi(f)=f(x)$ is a pure state. Its GNS Hilbert space is one-dimensional and the representation acts by evaluation at $x$. A probability measure instead gives a state $\varphi(f)=\int f\,d\mu$ and an $L^2(X,\mu)$ representation by multiplication operators. This recovers the classical measure model.

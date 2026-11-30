@@ -32,3 +32,9 @@ Gödel encodes formulas and proofs as natural numbers so a theory can reason abo
 1. Explain the role of Gödel numbering in constructing the sentence $G$.
 2. Why must $F$ be able to express arithmetic for the theorems to apply?
 3. Discuss why the second theorem is a strengthening rather than a separate result from the first.
+
+---
+
+## Gödel sentence and theory dependence
+
+A Gödel sentence is constructed to assert, in a coded way, that it is not provable in a specified theory. If the theory is consistent and satisfies the required representability conditions, the sentence is independent under the standard strengthened hypotheses. The sentence is theory-relative: a stronger theory may prove it. Rosser’s refinement weakens the consistency assumption for the first theorem.

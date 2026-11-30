@@ -32,3 +32,9 @@ A $C^*$-algebra is a Banach *-algebra with $\|a^*a\|=\|a\|^2$. Positivity means 
 1. Verify $\ell^\infty$ with pointwise operations and complex conjugation is a commutative C\*-algebra.
 2. Show that the C\*-identity implies $\|a\| = \sup\{|\lambda| : \lambda \in \sigma(a)\}$ for self-adjoint $a$.
 3. Explain why $M_n(\mathbb{C})$ with the operator norm is a C\*-algebra.
+
+---
+
+## Matrices as the finite-dimensional model
+
+Every finite-dimensional $C^*$-algebra is a direct sum of full matrix algebras. For a matrix $A$, positivity is equivalent to being self-adjoint with nonnegative eigenvalues, and continuous functions of $A$ act on eigenvalues. The Gelfand representation is the commutative analogue: a unital commutative $C^*$-algebra is $C(X)$ for a compact Hausdorff space $X$.
