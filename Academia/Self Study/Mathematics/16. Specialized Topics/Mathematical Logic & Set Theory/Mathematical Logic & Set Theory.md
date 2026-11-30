@@ -33,3 +33,9 @@ Propositional and predicate logic establish formal syntax and semantics; model t
 
 - Herbert Enderton, *A Mathematical Introduction to Logic*
 - Thomas Jech, *Set Theory*
+
+---
+
+## Study order and foundations
+
+Start with formal languages and proof systems, then model theory and computability. Incompleteness links arithmetic to limits of formal proof. Set theory develops ZFC, ordinals, cardinals, and choice; constructibility and forcing then prove relative consistency and independence results. Keep assumptions visible: a theorem proved in ZFC may fail or change in ZF without choice.
