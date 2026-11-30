@@ -30,3 +30,9 @@ The modern, scheme-theoretic reformulation of [[4.13 Algebraic Geometry (Classic
 ## Local-to-global language
 
 Algebraic geometry translates equations into geometric spaces and geometric structure into rings, ideals, and modules. Affine schemes retain nilpotents and prime-ideal structure beyond classical point sets; localization studies neighborhoods around primes, and sheaves assemble local algebra. For classical problems, start with varieties and the Nullstellensatz; scheme-theoretic generalizations become necessary for arithmetic and families over non-algebraically-closed fields.
+
+---
+
+## Classical and modern viewpoints
+
+Classical varieties are zero sets of polynomials; coordinate rings turn geometric maps into algebra homomorphisms. Schemes refine this viewpoint by attaching prime spectra and structure sheaves, retaining nilpotents and arithmetic base rings. Start with affine examples and the Nullstellensatz, then use localization to understand local rings and morphisms. Specify the base field because algebraic closure changes point sets.
