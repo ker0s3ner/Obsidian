@@ -23,6 +23,10 @@ $$F \nvdash \text{Con}(F)$$
 
 ---
 
+## Arithmetization and consistency
+
+Gödel encodes formulas and proofs as natural numbers so a theory can reason about its own syntax. The first incompleteness theorem applies to consistent, effectively axiomatized theories that represent enough arithmetic: some sentence is undecidable in that theory. The second theorem says such a theory cannot prove its own formalized consistency under standard derivability conditions. Neither result prevents stronger theories from proving statements independent of weaker ones.
+
 ## Practice Problems
 
 1. Explain the role of Gödel numbering in constructing the sentence $G$.

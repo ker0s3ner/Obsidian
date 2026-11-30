@@ -23,6 +23,10 @@ All are provably equivalent to AC over ZF.
 
 ---
 
+## Equivalent principles and consequences
+
+The axiom of choice selects one element from each member of an arbitrary family of nonempty sets. In ZF it is equivalent to Zorn’s lemma, the well-ordering theorem, and the statement that every vector space has a basis. Weaker forms, such as countable choice or dependent choice, have different consequences. Many familiar compactness and cardinal arithmetic results use choice, so identify the exact form required.
+
 ## Practice Problems
 
 1. Show that Zorn's Lemma implies every vector space has a basis.

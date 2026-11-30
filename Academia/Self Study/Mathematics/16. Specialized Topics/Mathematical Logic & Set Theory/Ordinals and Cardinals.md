@@ -25,6 +25,10 @@ $\aleph_0 = |\mathbb{N}|$; $2^{\aleph_0} = |\mathbb{R}|$ (the continuum).
 
 ---
 
+## Order types and cardinalities
+
+An ordinal represents the order type of a well-ordered set; each ordinal is the set of its predecessors. Ordinal addition and multiplication are order-sensitive and generally noncommutative. A cardinal measures size up to bijection, often identified with the least ordinal of that size. The successor cardinal $\kappa^+$ is the least cardinal larger than $\kappa$, while cofinality records the least order type of an unbounded subset. Do not confuse ordinal and cardinal arithmetic.
+
 ## Practice Problems
 
 1. Show that $\omega + 1 \neq \omega$ as ordinals but $|\omega+1| = |\omega|$ as cardinals.

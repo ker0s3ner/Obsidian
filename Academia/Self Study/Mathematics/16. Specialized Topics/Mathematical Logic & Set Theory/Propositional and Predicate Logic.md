@@ -29,6 +29,10 @@ Gödel's completeness theorem: a first-order sentence is provable from a set of 
 
 ---
 
+## Syntax, semantics, and quantifiers
+
+Propositional logic treats whole statements as variables and combines them with connectives; predicate logic adds variables, relations, and quantifiers over a domain. A formula with free variables expresses a property, while a sentence has no free variables and can be evaluated as true or false in a structure. Quantifier order matters: $\forall x\exists y$ does not generally imply $\exists y\forall x$. Bound-variable renaming preserves meaning when capture is avoided.
+
 ## Practice Problems
 
 1. Show $\neg(p \land q) \equiv \neg p \lor \neg q$ (De Morgan) via truth tables.

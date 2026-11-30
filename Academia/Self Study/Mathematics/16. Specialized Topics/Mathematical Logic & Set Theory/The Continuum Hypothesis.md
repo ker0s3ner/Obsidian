@@ -25,6 +25,10 @@ $$\text{CH is independent of ZFC}$$
 
 ---
 
+## Independence and relative consistency
+
+The continuum hypothesis asserts $2^{\aleph_0}=\aleph_1$. Gödel showed that if ZF is consistent, then ZFC plus CH is consistent by working in the constructible universe; Cohen showed that if ZFC is consistent, then ZFC plus not-CH is consistent via forcing. Thus CH is independent of ZFC, assuming consistency. Independence does not mean the statement has no truth value in a chosen model of set theory.
+
 ## Practice Problems
 
 1. Explain what it means for a statement to be independent of an axiom system.

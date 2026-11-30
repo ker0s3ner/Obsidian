@@ -14,6 +14,10 @@ First-order logic uses variables, predicates, quantifiers, and interpretations. 
 
 The compactness theorem says that a first-order theory is satisfiable when every finite subset is satisfiable. The completeness theorem connects semantic truth and formal proof. Cantor's theorem shows $|X|<|\mathcal{P}(X)|$, and incompleteness limits what sufficiently expressive consistent theories can prove.
 
+## A route through foundations
+
+Propositional and predicate logic establish formal syntax and semantics; model theory studies structures satisfying theories, while proof theory studies derivations and normalization. Computability identifies algorithmic limits, including undecidability. Set theory formalizes infinite collections and cardinal arithmetic, then forcing and large-cardinal axioms explore independence and strength. Keep the metatheory distinct from the object theory being studied, especially in consistency and independence arguments.
+
 ## Practice Problems
 
 1. Translate a quantified English statement into first-order notation.
