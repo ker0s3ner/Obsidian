@@ -41,6 +41,18 @@ Learn $C^*$-algebra axioms and the continuous functional calculus before states 
 
 ---
 
+---
+
+## A Finite-Dimensional Model
+
+For a finite-dimensional Hilbert space $H=\mathbb C^n$, the full operator algebra is $B(H)=M_n(\mathbb C)$. Its adjoint is conjugate transpose, its projections are orthogonal projections, and its states have the form $\varphi(A)=\operatorname{Tr}(\rho A)$ for a positive matrix $\rho$ of trace one. Pure states correspond to rank-one density matrices; mixed states are convex combinations.
+
+The infinite-dimensional theory keeps these ideas while separating closure notions. A C*-algebra is norm closed; a von Neumann algebra is weak-operator closed in a representation. The same abstract algebra may have different representations, so distinguish intrinsic algebraic properties from properties of a chosen Hilbert-space realization.
+
+When studying a claim, check whether it concerns norm convergence, strong operator convergence, or weak operator convergence. Strong convergence implies weak convergence, but weak convergence need not imply strong convergence, and neither generally implies norm convergence.
+
+---
+
 ## Practice Problems
 
 1. Verify the $C^*$ identity for a matrix with the operator norm.

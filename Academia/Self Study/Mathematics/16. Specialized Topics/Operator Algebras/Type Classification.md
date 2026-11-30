@@ -28,6 +28,18 @@ Classification uses the behavior of **projections** and whether a trace exists.
 
 A factor has center consisting only of scalar multiples of the identity. Type I factors resemble $B(H)$; type II factors have a trace with continuous dimension theory; type III factors have no nonzero finite projections and are organized by modular theory. The classification depends on the chosen representation and factor properties. Distinguish finite and semifinite traces, and avoid identifying a type solely from one example’s Hilbert-space dimension.
 
+---
+
+## Projections and Dimension
+
+For projections $p,q$ in a von Neumann algebra, Murray–von Neumann equivalence means there is a partial isometry $v$ with $v^*v=p$ and $vv^*=q$. In a type I factor, minimal projections exist and behave like rank-one projections. A type II$_1$ factor has a faithful normalized trace and projections can have any trace value in $[0,1]$, but there are no nonzero minimal projections. This continuous dimension scale distinguishes type II from type I.
+
+A type II$_\infty$ factor is semifinite with an infinite trace; type III factors have no nonzero finite projections and no faithful normal semifinite trace. The type decomposition is a theorem for factors, while a general von Neumann algebra can have a nontrivial center and is decomposed over its center into factors.
+
+The classification of type III factors is finer than the single label III; modular theory supplies invariants such as the Connes spectrum. State whether a claim is about the broad Murray–von Neumann type or a finer subclass.
+
+---
+
 ## Practice Problems
 
 1. Show $B(H)$ for finite-dimensional $H$ is type I.

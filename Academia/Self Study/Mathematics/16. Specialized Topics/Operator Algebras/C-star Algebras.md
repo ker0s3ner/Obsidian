@@ -33,6 +33,18 @@ Every finite-dimensional $C^*$-algebra is a direct sum of full matrix algebras. 
 
 ---
 
+---
+
+## Continuous Functional Calculus in a Matrix Example
+
+Let $A$ be a self-adjoint matrix with eigenvalues $\lambda_1,\ldots,\lambda_n$. For a continuous function $f$ on its spectrum, $f(A)$ is obtained by applying $f$ to each eigenvalue in an orthonormal eigenbasis. The norm satisfies $\|f(A)\|=\max_i|f(\lambda_i)|$. In an abstract unital C*-algebra, the continuous functional calculus gives the same construction for a normal element using its compact spectrum.
+
+A self-adjoint element $a$ is positive exactly when its spectrum is contained in $[0,\infty)$; then it has a unique positive square root $a^{1/2}$ and can be written $b^*b$. For a nonunital C*-algebra, positivity is interpreted in the unitization or through the positive cone; not every element has a square root of this form.
+
+The Gelfand representation identifies a unital commutative C*-algebra with $C(X)$ for its compact character space. In the nonunital case, the corresponding algebra is $C_0(X)$ on a locally compact Hausdorff space. This is the basic bridge between operator algebra and topology.
+
+---
+
 ## Practice Problems
 
 1. Verify $\ell^\infty$ with pointwise operations and complex conjugation is a commutative C\*-algebra.

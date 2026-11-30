@@ -33,6 +33,18 @@ For $C(X)$ and a point $x\in X$, evaluation $\varphi(f)=f(x)$ is a pure state. I
 
 ---
 
+---
+
+## Why the Quotient Is Needed
+
+The form $\langle a,b\rangle=\varphi(b^*a)$ is positive semidefinite but may vanish on nonzero elements. Cauchy–Schwarz for positive functionals shows its null space is a left ideal, so left multiplication descends to the quotient. Completing that quotient produces $H_\varphi$, and the vector represented by the identity is cyclic because the orbit of $1$ contains the dense image of every algebra element.
+
+For $A=C(X)$ and a probability measure $\mu$, the state $\varphi(f)=\int f\,d\mu$ gives the Hilbert space $L^2(X,\mu)$ and representation by multiplication: $(\pi(g)h)(x)=g(x)h(x)$. The cyclic vector is the constant function $1$. Point evaluation is the special case of a point mass and gives a one-dimensional representation.
+
+Equivalent cyclic representations with the same vector state are unitarily equivalent. The construction is canonical up to this equivalence, not a preferred choice of coordinates.
+
+---
+
 ## Practice Problems
 
 1. Verify $\langle a,b\rangle = \varphi(b^*a)$ is positive semi-definite using positivity of $\varphi$.

@@ -33,6 +33,18 @@ For the algebra of all matrices with a faithful density matrix $\rho$, the modul
 
 ---
 
+---
+
+## Finite-Dimensional Calculation
+
+Let $M=M_n(\mathbb C)$ act on itself with Hilbert–Schmidt inner product and let $\rho$ be a positive invertible density matrix. For the faithful state $\varphi(x)=\operatorname{Tr}(\rho x)$, the modular flow is $\sigma_t(x)=\rho^{it}x\rho^{-it}$. It fixes $\rho$ and is an automorphism for every $t$; when $\rho$ is proportional to the identity, the state is tracial and the modular flow is trivial.
+
+In general, the cyclic-separating vector determines the state and the modular operator. The modular automorphisms preserve that state and satisfy the KMS condition at inverse temperature one in the standard normalization. The flow depends on the state, while the centralizer consists of elements fixed by the flow.
+
+The finite-dimensional example is inner because every automorphism of a full matrix algebra is implemented by conjugation. In type III von Neumann algebras, modular flow can encode intrinsic dynamics and need not be implemented by a unitary belonging to the algebra itself.
+
+---
+
 ## Practice Problems
 
 1. Explain why $\Omega$ must be both cyclic and separating for the construction to work.
