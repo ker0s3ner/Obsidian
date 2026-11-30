@@ -54,3 +54,11 @@ A useful cycle is: learn vocabulary, calculate examples, prove a basic result, s
 ## Choosing a Route
 
 The suggested progression is a dependency guide, not a rigid timetable. Calculus and linear algebra can be studied in parallel after algebra and geometry. Proof-based analysis, abstract algebra, and topology benefit from foundational proof practice. Measure theory is best approached after real analysis; algebraic topology after point-set topology and group theory. Specialized topics often require several prerequisites, so use each course map to identify gaps and return to earlier notes as needed.
+
+---
+
+## Practice Problems
+
+1. Choose a three-topic prerequisite path from the vault and explain how each definition or theorem supports the next topic.
+2. Select one theorem from an advanced note, state its hypotheses precisely, and give an example satisfying them.
+3. Keep an error log for a solved problem: identify the first invalid step, repair it, and state a general check that would catch it.

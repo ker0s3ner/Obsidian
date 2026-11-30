@@ -36,3 +36,12 @@ Start with parametrized curves and surfaces to build intuition for tangent space
 ## How the unit is organized
 
 Curves and surfaces introduce arc length, curvature, and normal data. Manifolds and tangent bundles make these constructions coordinate-independent; Riemannian metrics and connections then define geodesics and covariant derivatives. Curvature and Jacobi fields describe local geodesic behavior, while fiber bundles and connections add global structure. Finish with curvature-topology theorems, always noting orientability, completeness, and boundary hypotheses.
+
+---
+
+## Practice Problems
+
+1. Choose three connected topics from the Overview map. State the central definition in each, give a concrete example, and explain one dependency between adjacent topics.
+2. Select a central theorem from Overview. Write its full hypotheses and conclusion, then describe a boundary case showing why one hypothesis matters.
+3. Solve one representative exercise from two different topic notes in Overview and explain which method transfers between them and which does not.
+4. Write a short proof or derivation that links two topics in this map, citing the exact result used at each step.

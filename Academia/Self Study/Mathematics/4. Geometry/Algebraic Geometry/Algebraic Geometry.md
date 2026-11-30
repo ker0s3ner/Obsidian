@@ -36,3 +36,12 @@ Algebraic geometry translates equations into geometric spaces and geometric stru
 ## Classical and modern viewpoints
 
 Classical varieties are zero sets of polynomials; coordinate rings turn geometric maps into algebra homomorphisms. Schemes refine this viewpoint by attaching prime spectra and structure sheaves, retaining nilpotents and arithmetic base rings. Start with affine examples and the Nullstellensatz, then use localization to understand local rings and morphisms. Specify the base field because algebraic closure changes point sets.
+
+---
+
+## Practice Problems
+
+1. Choose three connected topics from the Overview map. State the central definition in each, give a concrete example, and explain one dependency between adjacent topics.
+2. Select a central theorem from Overview. Write its full hypotheses and conclusion, then describe a boundary case showing why one hypothesis matters.
+3. Solve one representative exercise from two different topic notes in Overview and explain which method transfers between them and which does not.
+4. Write a short proof or derivation that links two topics in this map, citing the exact result used at each step.
