@@ -21,6 +21,13 @@ For a normal operator with pure point spectrum, this reduces to the familiar dia
 
 ---
 
+## Functional calculus and spectral measures
+
+For a bounded normal operator $T$ on a complex Hilbert space, the spectral theorem represents $T$ as $T=\int_{\sigma(T)} z\,dE(z)$ for a projection-valued measure $E$. Each bounded Borel function $f$ defines $f(T)=\int f(z)\,dE(z)$, and the calculus respects sums, products, and conjugation: $(fg)(T)=f(T)g(T)$ and $\overline f(T)=f(T)^*$. The spectrum of $f(T)$ is contained in $f(\sigma(T))$, with equality for continuous functional calculus on the compact spectrum.
+
+For self-adjoint $T$, the spectral measure is supported on $\mathbb R$; positivity is equivalent to nonnegative spectrum. For unitary $U$, it is supported on the unit circle. Finite-dimensional diagonalization is the special case where the spectral measure has finitely many atomic projections onto eigenspaces.
+
+Do not infer that every normal operator has an orthonormal basis of eigenvectors in infinite dimensions: continuous spectrum may occur. The integral representation, rather than a sum over eigenvectors, is the general statement. Check boundedness and normality before applying this version of the theorem.
 ## Practice Problems
 
 1. Show a unitary operator is normal.

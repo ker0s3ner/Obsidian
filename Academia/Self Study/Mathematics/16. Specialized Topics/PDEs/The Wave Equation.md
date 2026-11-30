@@ -29,6 +29,13 @@ Information travels at speed exactly $c$: the value $u(x,t)$ depends only on dat
 
 ---
 
+## Cauchy problem and propagation
+
+The wave equation $u_{tt}=c^2\Delta u$ models propagation at finite speed. On $\mathbb R^n$, initial displacement $u(0,x)=f(x)$ and velocity $u_t(0,x)=g(x)$ determine the solution under suitable regularity and growth assumptions. In one dimension, d’Alembert’s formula is $u(t,x)=\tfrac12[f(x-ct)+f(x+ct)]+\tfrac1{2c}\int_{x-ct}^{x+ct}g(s)\,ds$; the solution at $(t,x)$ depends only on data in its backward light cone.
+
+For a bounded domain, boundary conditions matter: Dirichlet conditions fix displacement at the boundary, while Neumann conditions prescribe normal derivative. Multiplying the PDE by $u_t$ and integrating by parts yields the energy $E(t)=\tfrac12\int(|u_t|^2+c^2|\nabla u|^2)\,dx$, conserved when boundary flux vanishes. Energy estimates provide uniqueness and continuous dependence on initial data.
+
+Separation of variables expands solutions in eigenfunctions of the spatial Laplacian, turning each mode into an oscillator. Check the domain, boundary conditions, regularity assumptions, and normalization of eigenfunctions before using this representation.
 ## Practice Problems
 
 1. Verify d'Alembert's formula solves the wave equation directly by substitution.

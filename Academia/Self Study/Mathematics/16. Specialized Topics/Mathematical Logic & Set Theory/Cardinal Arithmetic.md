@@ -25,6 +25,13 @@ proved via a diagonal argument showing no surjection $\kappa \to \mathcal{P}(\ka
 
 ---
 
+## Arithmetic and comparison
+
+Cardinals compare sizes up to bijection. For finite cardinals, addition and multiplication agree with ordinary arithmetic; for infinite cardinals, assuming the axiom of choice, $\kappa+\lambda=\kappa\lambda=\max(\kappa,\lambda)$ whenever at least one of $\kappa,\lambda$ is infinite and both are nonzero. In particular, $\kappa\cdot\kappa=\kappa$. These identities rely on choice in their general form.
+
+Exponentiation behaves differently: $2^\kappa$ is strictly larger than $\kappa$ by Cantor's theorem, and $\kappa^\lambda$ need not be determined by the basic arithmetic laws. The continuum hypothesis asks whether $2^{\aleph_0}=\aleph_1$; it is independent of ZFC if ZFC is consistent. Keep cardinal exponentiation distinct from ordinal exponentiation, which is not commutative and tracks order type.
+
+A useful proof technique is to build explicit injections in both directions and apply Cantor–Bernstein to obtain a bijection. For sums and products of infinite cardinals, choice permits well-ordering and transfinite arguments; state the choice assumptions when they matter.
 ## Practice Problems
 
 1. Show $\aleph_0 + \aleph_0 = \aleph_0$ by an explicit bijection.
