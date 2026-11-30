@@ -33,6 +33,18 @@ is classified by the sign of the discriminant $B^2 - 4AC$, exactly as for conic 
 
 For $Au_{xx}+2Bu_{xy}+Cu_{yy}$ in two variables, the sign of $B^2-AC$ classifies the principal part as elliptic, parabolic, or hyperbolic, respectively. This is invariant under nonsingular coordinate changes up to scale. Elliptic equations model equilibrium, parabolic equations diffusion, and hyperbolic equations wave propagation. Lower-order terms and boundary conditions still affect solvability even after type is identified.
 
+---
+
+## Discriminant Convention and Example
+
+Write the principal part as $Au_{xx}+2Bu_{xy}+Cu_{yy}$. Its type is determined by $B^2-AC$: negative is elliptic, zero parabolic, positive hyperbolic. If the mixed term is instead written $bu_{xy}$, then $b=2B$ and the equivalent discriminant is $b^2-4AC$. State the convention before classifying; mixing these formulas produces factor-of-four errors.
+
+For $u_{xx}+2u_{xy}+u_{yy}=0$, the coefficient matrix has determinant $1-1=0$, so the equation is parabolic. The principal symbol is $(ξ_x+ξ_y)^2$, showing only one distinguished direction; a coordinate change aligned with $x+y$ and $x-y$ reduces the principal part to a single second derivative.
+
+In more than two variables, classify the principal coefficient matrix by its signature: elliptic when definite, hyperbolic or ultrahyperbolic according to the number of positive and negative directions. Variable-coefficient equations can change type across the domain, requiring local analysis.
+
+---
+
 ## Practice Problems
 
 1. Classify $u_{xx} - 4u_{xy} + 4u_{yy} = 0$.

@@ -31,6 +31,18 @@ On $\mathbb R^n$, the heat kernel is $G_t(x)=(4\pi\kappa t)^{-n/2}e^{-|x|^2/(4\k
 
 ---
 
+---
+
+## Kernel Checks and the Semigroup Law
+
+The heat kernel $G_t(x)$ is nonnegative and integrates to one, so convolution preserves constants and averages initial data rather than creating mass. Its variance grows like $2\alpha t$ in each coordinate, describing the spreading scale. Differentiating the Gaussian verifies $\partial_tG_t=\alpha\Delta G_t$ for $t>0$.
+
+The identity $G_t*G_s=G_{t+s}$ follows because independent Gaussian increments add their variances. It gives the solution operators a semigroup structure and explains the Markov property of diffusion. As $t\downarrow0$, $G_t*f\to f$ in suitable norms or at continuity points; for positive time the convolution smooths even rough data.
+
+On a bounded domain, eigenfunction expansion replaces the whole-space Gaussian. With Dirichlet Laplacian eigenvalues $\lambda_j>0$, each coefficient decays as $e^{-\alpha\lambda_jt}$. Boundary conditions therefore affect both the long-time equilibrium and the rate at which modes disappear.
+
+---
+
 ## Practice Problems
 
 1. Verify $\Phi(x,t)$ solves the heat equation for $t > 0$.

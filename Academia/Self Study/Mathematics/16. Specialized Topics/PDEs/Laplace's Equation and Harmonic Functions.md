@@ -39,6 +39,18 @@ For continuous boundary data $f$ on the unit circle, the disk solution is $u(re^
 
 ---
 
+---
+
+## Radial Harmonic Functions
+
+For a radial function $u(x)=v(r)$ in $\mathbb R^n$, $r=|x|$, the Laplacian is $\Delta u=v''(r)+(n-1)v'(r)/r$. Setting this to zero gives $v(r)=a+b r^{2-n}$ when $n\ne2$, and $v(r)=a+b\log r$ in two dimensions. These functions are harmonic away from the origin; the singularity at the origin explains the fundamental solution of the Laplacian.
+
+The mean-value property implies the maximum principle: if a harmonic function attained a strict interior maximum, its average over every sufficiently small sphere would equal that maximum, forcing the function to equal it on those spheres and, by connectedness, throughout the domain. This is the strong maximum principle in its harmonic setting.
+
+For Poisson's equation $-\Delta u=f$, the source term destroys the mean-value equality but retains comparison principles under suitable sign assumptions. Boundary data and domain regularity determine which existence theorem applies; uniqueness alone does not construct a solution.
+
+---
+
 ## Practice Problems
 
 1. Verify $u(x,y) = x^2 - y^2$ is harmonic in $\mathbb{R}^2$.

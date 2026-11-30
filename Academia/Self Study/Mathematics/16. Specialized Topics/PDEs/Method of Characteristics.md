@@ -35,6 +35,18 @@ For $u_t+c u_x=0$ with initial data $u(0,x)=f(x)$, characteristics satisfy $x(t)
 
 ---
 
+---
+
+## Noncharacteristic Initial Data
+
+For $a(x,y,u)u_x+b(x,y,u)u_y=c(x,y,u)$, the characteristic ODEs are $x'=a$, $y'=b$, and $u'=c$. Given data on an initial curve $s\mapsto(x_0(s),y_0(s),u_0(s))$, local solvability requires the curve's tangent not to be parallel to the characteristic direction $(a,b)$ at the initial point. If it is characteristic, the data may fail to determine a unique solution or may need a compatibility condition.
+
+For nonlinear transport $u_t+u u_x=0$ with initial profile $u(0,x)=f(x)$, characteristics move at speed $u=f(x_0)$. Thus $x=x_0+t f(x_0)$ and $u=f(x_0)$ along each curve. If $f'$ is negative somewhere, neighboring characteristics can cross in finite time, so the classical solution develops an unbounded gradient even while $u$ remains bounded. A weak entropy solution is then needed to select the physically meaningful continuation.
+
+The characteristic method is local for smooth solutions; it does not by itself resolve shocks or guarantee global regularity.
+
+---
+
 ## Practice Problems
 
 1. Solve $u_x - 2u_y = 0$, $u(x,0) = \sin x$ using characteristics.

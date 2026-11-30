@@ -29,6 +29,20 @@ A PDE relates a function of several variables to its partial derivatives. Record
 
 ---
 
+---
+
+## Well-Posedness and Choosing a Method
+
+Hadamard well-posedness asks for existence, uniqueness, and continuous dependence on the data. A formal expression satisfying the differential equation may still fail one of these requirements. The same PDE with different boundary or initial conditions can define a different problem or no solution at all.
+
+Use the principal part to identify likely behavior, then match the data to the equation: elliptic problems typically prescribe boundary values; parabolic problems prescribe initial data and spatial boundary conditions; hyperbolic problems require displacement and velocity (or equivalent characteristic data). Methods include separation of variables on compatible geometries, Fourier transforms on translation-invariant domains, energy estimates for uniqueness/stability, and weak formulations for low regularity.
+
+**Example — heat equation mode**
+
+On $0<x<\pi$ with zero Dirichlet boundary conditions, a separated mode $u(x,t)=X(x)T(t)$ yields $X_n=\sin(nx)$ and $T_n=e^{-\kappa n^2t}$. The higher spatial frequencies decay faster, illustrating parabolic smoothing. Superposition is justified for data in the appropriate function space.
+
+---
+
 ## Practice Problems
 
 1. Classify the heat, wave, and Laplace equations.
