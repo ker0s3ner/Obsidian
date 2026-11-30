@@ -29,3 +29,9 @@ The snake lemma and five lemma organize diagram chases. Projective and injective
 
 - Charles Weibel, *An Introduction to Homological Algebra*
 - Joseph Rotman, *An Introduction to Homological Algebra*
+
+---
+
+## From exact sequences to derived methods
+
+Review chain complexes and homology before learning diagram lemmas and resolutions. Compare projective and injective resolutions, then compute Ext, Tor, and group cohomology. Long exact sequences turn short exact input into calculable relations; spectral sequences organize filtrations when one exact sequence is not enough. Keep chain versus cochain grading and variance explicit, and verify exactness at every term in diagram chases.

@@ -29,3 +29,9 @@ The Gelfand representation identifies commutative unital $C^*$-algebras with con
 
 - Gert K. Pedersen, *Analysis Now*
 - Gerald J. Murphy, *C*-Algebras and Operator Theory*
+
+---
+
+## A route through operator algebras
+
+Review bounded operators, adjoints, and the spectral theorem first. Then compare $C^*$-algebras, where norm closure controls the algebra, with von Neumann algebras, where weak operator closure is central. States and GNS representations turn positive functionals into Hilbert-space models; projections encode decompositions and measurements. Distinguish norm, strong, and weak operator topologies whenever taking limits, since they yield different closures.

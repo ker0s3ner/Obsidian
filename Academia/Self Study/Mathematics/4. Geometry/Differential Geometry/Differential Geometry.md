@@ -24,3 +24,9 @@ The general theory of curves, surfaces, and manifolds using calculus — the cla
 
 > [!tip] Where This Leads
 > This folder covers the classical/general theory; [[4.11 Riemannian Geometry]] develops the Riemannian-specific tools (geodesics, exponential map, comparison theorems) in full depth.
+
+---
+
+## From curves to global geometry
+
+Start with parametrized curves and surfaces to build intuition for tangent spaces and curvature. Manifolds and tangent bundles make these ideas coordinate-independent; Riemannian metrics and connections define geodesics and covariant differentiation. Curvature and Jacobi fields describe how nearby geodesics separate, while bundles and connections generalize the construction. Finish with global theorems linking curvature to topology. At each stage distinguish coordinate formulas from geometric definitions.
