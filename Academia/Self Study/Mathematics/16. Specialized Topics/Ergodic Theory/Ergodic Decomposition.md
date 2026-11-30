@@ -30,3 +30,9 @@ Under standard hypotheses for a Borel action on a suitable space, an invariant p
 1. Explain why the set of invariant measures is convex.
 2. Show that a system with exactly two disjoint invariant sets of positive measure has a nontrivial ergodic decomposition.
 3. Relate the ergodic decomposition to extreme points of a convex set.
+
+---
+
+## Invariant functions and components
+
+The ergodic components can be viewed through the invariant sigma-algebra: conditional expectation onto this sigma-algebra gives the componentwise average of an observable. In an ergodic system the invariant sigma-algebra is trivial, so the conditional expectation is constant. This connects the decomposition theorem directly to Birkhoff’s theorem and explains why nonergodic time averages can depend on the component.

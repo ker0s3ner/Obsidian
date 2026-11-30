@@ -40,3 +40,9 @@ For a finite measurable partition $\mathcal P$, its entropy is $H(\mathcal P)=-\
 1. Compute $H(\mathcal{P})$ for a partition into $n$ equal-measure pieces.
 2. Explain intuitively why entropy is an isomorphism invariant of measure-preserving systems.
 3. Show that an isometry (e.g. a rotation) has zero entropy.
+
+---
+
+## Bernoulli shift example
+
+For a Bernoulli shift with symbol probabilities $p_1,\ldots,p_m$, the measure-theoretic entropy is $-\sum_i p_i\log p_i$. It is zero for a deterministic one-symbol process and maximal for a uniform distribution on the alphabet. Entropy is invariant under measure-theoretic conjugacy, making it a useful obstruction to isomorphism, but equal entropy does not imply isomorphism.

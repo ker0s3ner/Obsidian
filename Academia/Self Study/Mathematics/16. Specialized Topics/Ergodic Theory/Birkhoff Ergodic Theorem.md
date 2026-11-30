@@ -34,3 +34,9 @@ For a measure-preserving transformation $T$ and $f\in L^1$, Birkhoff’s theorem
 1. State the ergodic hypothesis precisely and explain why it's needed for the space-average conclusion.
 2. Apply Birkhoff's theorem to an irrational rotation of the circle.
 3. Explain the difference between Birkhoff's a.e. convergence and von Neumann's $L^2$ convergence.
+
+---
+
+## Example: irrational rotation
+
+For an irrational rotation $T(x)=x+\alpha\pmod1$ of the circle with Lebesgue measure, ergodicity implies $N^{-1}\sum_{k<N}f(T^kx)\to\int_0^1f(x)dx$ for almost every starting point and every fixed $f\in L^1$. If $f$ is continuous, unique ergodicity strengthens the convergence to uniform in the starting point. The almost-everywhere and uniform conclusions use different hypotheses.

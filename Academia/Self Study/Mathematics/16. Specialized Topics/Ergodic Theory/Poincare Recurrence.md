@@ -32,3 +32,9 @@ If $T$ preserves a finite measure, almost every point of a measurable set $A$ re
 1. Explain why finiteness of $\mu(X)$ is essential to the proof.
 2. Give a measure-preserving system on infinite measure space where recurrence fails.
 3. Show that recurrence applies to any measurable set, not just "nice" ones.
+
+---
+
+## Return-time interpretation
+
+For almost every $x\in A$, there are arbitrarily large $n$ such that $T^nx\in A$. The first return time is finite almost everywhere on $A$, and Kac’s lemma relates its conditional mean to $1/\mu(A)$ in an ergodic probability-preserving system. Recurrence gives no universal bound for each individual point or a prescribed return interval.

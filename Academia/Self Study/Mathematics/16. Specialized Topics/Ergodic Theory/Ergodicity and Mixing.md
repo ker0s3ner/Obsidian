@@ -42,3 +42,9 @@ A measure-preserving system is ergodic when invariant sets have measure zero or 
 1. Show that mixing implies ergodic.
 2. Give an example of a system that is ergodic but not mixing.
 3. Prove that the doubling map $x \mapsto 2x \mod 1$ is mixing.
+
+---
+
+## An ergodic system that is not mixing
+
+An irrational rotation of the circle is ergodic with respect to Lebesgue measure but not mixing. The character $f(x)=e^{2\pi ix}$ evolves as $f(T^nx)=e^{2\pi in\alpha}f(x)$, so correlations retain modulus one instead of tending to zero. This explicit example shows that ergodicity rules out invariant sets, while mixing requires decay of correlations.
