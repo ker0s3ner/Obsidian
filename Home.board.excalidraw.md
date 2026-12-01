@@ -618,6 +618,186 @@ tags: [excalidraw]
         54,
         168
       ]
+    },
+    {
+      "id": "-zGjFzGTfEw-4q8hFera6",
+      "type": "freedraw",
+      "x": 525.75,
+      "y": 116.95001220703125,
+      "width": 86,
+      "height": 229,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a9",
+      "roundness": null,
+      "seed": 1923571864,
+      "version": 37,
+      "versionNonce": 1030073064,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796154651496,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          68
+        ],
+        [
+          0,
+          95
+        ],
+        [
+          0,
+          118
+        ],
+        [
+          0,
+          134
+        ],
+        [
+          0,
+          152
+        ],
+        [
+          0,
+          158
+        ],
+        [
+          0,
+          156
+        ],
+        [
+          -1,
+          148
+        ],
+        [
+          -3,
+          129
+        ],
+        [
+          -8,
+          31
+        ],
+        [
+          -8,
+          11
+        ],
+        [
+          -7,
+          -10
+        ],
+        [
+          -3,
+          -27
+        ],
+        [
+          9,
+          -52
+        ],
+        [
+          14,
+          -59
+        ],
+        [
+          19,
+          -65
+        ],
+        [
+          23,
+          -68
+        ],
+        [
+          28,
+          -71
+        ],
+        [
+          31,
+          -70
+        ],
+        [
+          35,
+          -66
+        ],
+        [
+          51,
+          -45
+        ],
+        [
+          55,
+          -37
+        ],
+        [
+          58,
+          -30
+        ],
+        [
+          60,
+          -24
+        ],
+        [
+          59,
+          -10
+        ],
+        [
+          52,
+          0
+        ],
+        [
+          43,
+          8
+        ],
+        [
+          29,
+          17
+        ],
+        [
+          3,
+          27
+        ],
+        [
+          -7,
+          29
+        ],
+        [
+          -15,
+          30
+        ],
+        [
+          -21,
+          30
+        ],
+        [
+          -26,
+          30
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        -26,
+        30
+      ]
     }
   ],
   "appState": {
