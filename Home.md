@@ -35,3 +35,8 @@ year: 2026
 
 
 
+
+```terminal
+language: python
+script: print('hello')
+```
