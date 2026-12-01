@@ -46,3 +46,9 @@ symbol: AAPL
 range: 3mo
 interval: 1d
 ```
+
+
+```whiteboard
+height: 480
+caption: Board
+```
