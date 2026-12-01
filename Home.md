@@ -40,3 +40,9 @@ year: 2026
 language: python
 script: print('hello')
 ```
+
+```candles
+symbol: AAPL
+range: 3mo
+interval: 1d
+```
