@@ -34,7 +34,7 @@ tags: [excalidraw]
       "version": 24,
       "versionNonce": 656720536,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154642596,
       "link": null,
       "locked": false,
@@ -134,10 +134,7 @@ tags: [excalidraw]
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        34,
-        107
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "u1GMOK3DkLlBrMqBxFjWD",
@@ -162,7 +159,7 @@ tags: [excalidraw]
       "version": 30,
       "versionNonce": 469336808,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154644044,
       "link": null,
       "locked": false,
@@ -286,10 +283,7 @@ tags: [excalidraw]
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        52,
-        28
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "1d6LAWEa4Ay2-sxKSDpIl",
@@ -314,7 +308,7 @@ tags: [excalidraw]
       "version": 8,
       "versionNonce": 201834648,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154644915,
       "link": null,
       "locked": false,
@@ -350,10 +344,7 @@ tags: [excalidraw]
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        18,
-        0
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "SufeAK5fVQxh0iQrEBxz3",
@@ -378,7 +369,7 @@ tags: [excalidraw]
       "version": 58,
       "versionNonce": 227487464,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154646915,
       "link": null,
       "locked": false,
@@ -614,10 +605,7 @@ tags: [excalidraw]
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        54,
-        168
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "-zGjFzGTfEw-4q8hFera6",
@@ -642,7 +630,7 @@ tags: [excalidraw]
       "version": 37,
       "versionNonce": 1030073064,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154651496,
       "link": null,
       "locked": false,
@@ -794,10 +782,7 @@ tags: [excalidraw]
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        -26,
-        30
-      ]
+      "lastCommittedPoint": null
     }
   ],
   "appState": {
