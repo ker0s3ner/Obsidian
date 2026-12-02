@@ -25,7 +25,7 @@ view: week
 
 ---
 
-## 🧑‍🔧 Activity
+## 🧑‍🔧 Activityhttps://id-preview--a63b16f5-d9ea-4cb6-a9c5-4f96a786c146.lovable.app/app/wiki/Academia/Self%20Study/Mathematics/15.%20Abstract%20Algebra/15.1%20Group%20Theory
 
 ```activ
 year: 2026
